@@ -78,7 +78,7 @@
 
 [Sexlab Framework Sound Replacer AIO.7z](https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer)
 
-[Sexlab Survival 0.685 BETA (14-Mar-2022).7z (Scroll down a bit to see the attachement file)](https://www.loverslab.com/blogs/entry/12799-mod-features/?tab=comments#comment-54218)
+[Sexlab Survival 0.685 BETA (14-Mar-2022).7z](https://www.loverslab.com/blogs/entry/12799-mod-features/?tab=comments#comment-54218) (Scroll down a bit to see the attachement file)
 
 [Simple Slavery Plus Plus 6.3.16 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
@@ -91,8 +91,6 @@
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
-
-[TroublesofHeroineSE2.7.3.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 
 [TroublesofHeroineSE2.7.3.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 

@@ -4,7 +4,7 @@ Without any perk you can craft any iron/hide level outfits and weapons, includin
 Keep in mind this is only to craft them, you can aquire some of them at vendors or enemies.
 Press Ctrl+F to search for an outfit in particular.
 
-**CHANGES IN VANILLA OUTFITS**
+# **CHANGES IN VANILLA OUTFITS**
 
 	
 **Clothing**
@@ -19,25 +19,25 @@ Fine Clothing : Journeyman smithing perk
 
 High end (jarl clothing, wedding, a couple unique ones): Advanced smithing perk
 
-_Blades armor_
+**Blades armor**
 
 Journeyman smithing + Main quest 'Alduin's Wall'
 
-_Skaal outfit_
+**Skaal outfit**
 
 Basic smithing + Dragonborn quest 'The Fate of the Skaal'
 
-_Religious Amulets (that you need to craft Religious earrings and panties in other mods down below)_
+**Religious Amulets (that you need to craft Religious earrings and panties in other mods down below)**
 
 Journeyman smithing perk
 
-_Can craft basic tools with no perks_
+**Can craft basic tools with no perks**
 
-_Silver weapons_
+**Silver weapons**
 
 Basic smithing
 
-_Arcane archer pack (creation club)_
+**Arcane archer pack (creation club)**
 
 Journeyman smithing
 

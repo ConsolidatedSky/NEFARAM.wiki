@@ -10,9 +10,13 @@ Press Ctrl+F to search for an outfit in particular.
 _Clothing_
 
 Craft at tanning rack
+
 Ragged Clothes : No perk required
+
 Poor and middle class clothing : Basic smithing perk
+
 Fine Clothing : Journeyman smithing perk
+
 High end (jarl clothing, wedding, a couple unique ones): Advanced smithing perk
 
 _Blades armor_

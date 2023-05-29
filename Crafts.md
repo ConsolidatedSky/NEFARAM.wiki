@@ -44,8 +44,8 @@ Journeyman smithing
 
 # Added Outfits & Items
 
-Tamriel Distribution
-	Some Creation Club Items are now sold by vendors, mostyly Khajiit caravans, and East Empire company traders
+### [Tamriel Distribution](https://www.nexusmods.com/skyrimspecialedition/mods/71372)
+Some Creation Club Items are now sold by vendors, mostyly Khajiit caravans, and East Empire company traders
 
 TAWOBA
 	Sold by blacksmiths

@@ -7,7 +7,7 @@ Press Ctrl+F to search for an outfit in particular.
 **CHANGES IN VANILLA OUTFITS**
 
 	
-_Clothing_
+**Clothing**
 
 Craft at tanning rack
 

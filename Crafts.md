@@ -5,23 +5,40 @@ Keep in mind this is only to craft them, you can aquire some of them at vendors 
 Press Ctrl+F to search for an outfit in particular.
 
 **CHANGES IN VANILLA OUTFITS**
-	Clothing
-		Craft at tanning rack
-		Ragged Clothes : No perk required
-		Poor and middle class clothing : Basic smithing perk
-		Fine Clothing : Journeyman smithing perk
-		High end (jarl clothing, wedding, a couple unique ones): Advanced smithing perk
-	Blades armor
-		Journeyman smithing + Main quest 'Alduin's Wall'
-	Skaal outfit
-		Basic smithing + Dragonborn quest 'The Fate of the Skaal'
-	Religious Amulets (that you need to craft Religious earrings and panties in other mods down below)
-		Journeyman smithing perk
-	Can craft basic tools with no perks
-	Silver weapons
-		Basic smithing
-	Arcane archer pack (creation club)
-		Journeyman smithing
+
+	
+_Clothing_
+
+Craft at tanning rack
+Ragged Clothes : No perk required
+Poor and middle class clothing : Basic smithing perk
+Fine Clothing : Journeyman smithing perk
+High end (jarl clothing, wedding, a couple unique ones): Advanced smithing perk
+
+_Blades armor_
+
+Journeyman smithing + Main quest 'Alduin's Wall'
+
+_Skaal outfit_
+
+Basic smithing + Dragonborn quest 'The Fate of the Skaal'
+
+_Religious Amulets (that you need to craft Religious earrings and panties in other mods down below)_
+
+Journeyman smithing perk
+
+_Can craft basic tools with no perks_
+
+_Silver weapons_
+
+Basic smithing
+
+_Arcane archer pack (creation club)_
+
+Journeyman smithing
+
+
+
 
 Tamriel Distribution
 	Some Creation Club Items are now sold by vendors, mostyly Khajiit caravans, and East Empire company traders

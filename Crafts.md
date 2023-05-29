@@ -7,7 +7,7 @@ Press Ctrl+F to search for an outfit in particular.
 # CHANGES IN VANILLA OUTFITS
 
 	
-## Clothing
+###Clothing
 
 Craft at tanning rack
 
@@ -19,7 +19,7 @@ Fine Clothing : Journeyman smithing perk
 
 High end (jarl clothing, wedding, a couple unique ones): Advanced smithing perk
 
-**Blades armor**
+###Blades armor
 
 Journeyman smithing + Main quest 'Alduin's Wall'
 

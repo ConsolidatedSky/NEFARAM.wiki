@@ -4,10 +4,10 @@ Without any perk you can craft any iron/hide level outfits and weapons, includin
 Keep in mind this is only to craft them, you can aquire some of them at vendors or enemies.
 Press Ctrl+F to search for an outfit in particular.
 
-# **CHANGES IN VANILLA OUTFITS**
+# CHANGES IN VANILLA OUTFITS
 
 	
-**Clothing**
+## Clothing
 
 Craft at tanning rack
 

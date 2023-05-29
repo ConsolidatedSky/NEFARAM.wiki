@@ -121,15 +121,15 @@ Blades armor worn by Delphine
 
 ### [Bretonic Leather Armor](https://www.nexusmods.com/skyrimspecialedition/mods/62773)
 
-Basic smithing
+Perk : Basic smithing
 
 ### [Demon Hunter Armor](https://www.nexusmods.com/skyrimspecialedition/mods/28024)
 
-Advanced smithing
+Perk : Advanced smithing
 	
 ### [Stormcloak Warmaiden](https://www.nexusmods.com/skyrimspecialedition/mods/60530)
 
-Basic smithing + Join the Stormcloaks
+Perk : Basic smithing + Join the Stormcloaks
 
 Worn by some Stormcloaks
 	
@@ -202,7 +202,7 @@ Same as above
 	
 ### [Twilight Princess armor](https://www.nexusmods.com/skyrimspecialedition/mods/71182)
 
-Journeyman Smithing + Dawnguard quest 'Awakening' (meet Serana)
+Perk : Journeyman Smithing + Dawnguard quest 'Awakening' (meet Serana)
 
 Nerf Armor to Elven values
 
@@ -220,7 +220,7 @@ Default variant worn by Mirabelle Ervine
 
 Now craftable
 
-Advanced Smithing + Being Nord Race
+Perk : Advanced Smithing + Being Nord Race
 
 Reduced value to Ebony-ish
 

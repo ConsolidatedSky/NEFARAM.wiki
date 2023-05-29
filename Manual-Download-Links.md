@@ -50,7 +50,7 @@
 
 [Simple Slavery Plus Plus 6.3.16 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
-prompt"Heat & Hunger](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
+[Heat & Hunger](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
 
 [DW 2022-03-03.7z](https://www.loverslab.com/files/file/5123-dripping-when-aroused-se/)
 

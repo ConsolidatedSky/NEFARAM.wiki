@@ -1,4 +1,4 @@
-**Loverslab Mods**
+# Loverslab Mods
 
 [1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
@@ -48,6 +48,10 @@
 
 [ParadiseHallsEnhanced(PAHE)SSE_8.1.6_Fomod.7z](https://www.loverslab.com/files/file/6305-paradise-halls-enhanced-pahe-special-edition-with-the-customary-addons/)
 
+[PAH_AndYouGetASlave_0.63b_SSE.7z](https://www.loverslab.com/files/file/4318-pah-and-you-get-a-slave-lese/)
+
+[PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
+
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
 [Radiant Prostitution-Gigolo SE v7.0.4.7z](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
@@ -62,7 +66,7 @@
 
 [SLSFFameComments v3.31 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
-[SLWidgets 2.0.7 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
+[SLWidgets 2.0.8 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
 
 [Schlongs_of_Skyrim_SE - v1.1.4.rar](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
@@ -80,7 +84,7 @@
 
 [Sexlab Survival 0.685 BETA (14-Mar-2022).7z](https://www.loverslab.com/blogs/entry/12799-mod-features/?tab=comments#comment-54218) (Scroll down a bit to see the attachement file)
 
-[Simple Slavery Plus Plus 6.3.16 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
+[Simple Slavery Plus Plus 6.3.19 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
 [SoS Uncloaked.zip](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
 

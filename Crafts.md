@@ -328,6 +328,6 @@ Perk : Basic smithing
 
 Sold by khajits
 
-###[ZaZ Items](https://www.loverslab.com/files/file/5957-zaz-animation-packs-for-se/)
+### [ZaZ Items](https://www.loverslab.com/files/file/5957-zaz-animation-packs-for-se/)
 
 Can craft some after finishing the 'Olava's Niece' quest from Diary of Mine

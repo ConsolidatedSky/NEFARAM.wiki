@@ -243,7 +243,7 @@ You can hide quests you dont want to do with [Hide your quests](https://www.nexu
 
 Press G for the Survival Wheel, with tons of useful actions to do. The 'Status' one especially.
 
-I removed most weird conditions like books to craft armors from mods or chests with the armors placed in the world : you usually need just the right smithing perk and sometimes a quest completed ([Stormcloak gear](https://www.nexusmods.com/skyrimspecialedition/mods/60530) if you join the stormcloaks, [Brotherhood bandoliers](https://www.nexusmods.com/skyrimspecialedition/mods/67796) if you join them etc...), at merchants, or worn by NPCs. [Here](https://github.com/ConsolidatedSky/NEFARAM/blob/main/NEFARAM_Crafts.txt) is the full list of changes.
+I removed most weird conditions like books to craft armors from mods or chests with the armors placed in the world : you usually need just the right smithing perk and sometimes a quest completed ([Stormcloak gear](https://www.nexusmods.com/skyrimspecialedition/mods/60530) if you join the stormcloaks, [Brotherhood bandoliers](https://www.nexusmods.com/skyrimspecialedition/mods/67796) if you join them etc...), at merchants, or worn by NPCs. [Here](https://github.com/ConsolidatedSky/NEFARAM/wiki/Crafts) is the full list of changes.
 
 If you have some devices you can't take off talk to blacksmiths, fences, guards or jailmasters in city jails.
 

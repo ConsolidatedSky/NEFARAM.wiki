@@ -6,6 +6,12 @@
 
 [636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
 
+[Acheron Extension Library 1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
+	
+[Acheron - Simple Rescue-0.6.1.zip](https://www.loverslab.com/files/file/26640-simple-outcomes-for-acheron/)
+
+[Acheron - Simple Slavery-0.9.1.zip](https://www.loverslab.com/files/file/26640-simple-outcomes-for-acheron/)
+
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
 [BaboDialogue.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
@@ -100,5 +106,5 @@
 
 [TroublesofHeroineSE2.7.3.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 
-[YameteKudasai - 1.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.1.2.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 

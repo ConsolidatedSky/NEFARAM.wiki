@@ -300,7 +300,8 @@ Perk : Rare Smithing
 
 Rebalanced to elven strengh, removed hair and staff, renamed parts
 
-Default variantw orn by Sybille Stentor
+Worn : Sybille Stentor (Default variant)
+       Meridia (White Variant)
 	
 ### [COCO Witchiness](https://www.patreon.com/Rektas)
 Clothing

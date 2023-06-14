@@ -153,7 +153,7 @@ NEFARAM requires a more CPU power than that, expect it to be ~20% more resource 
 
 **Increase your pagefile** (recommended : 40 GB).
 
-Size : 140 GB ( and another 190 for the downloads). Put the modlist on an SSD please.
+Size : 190 GB ( and another 140 for the downloads). Put the modlist on an SSD please.
 
 Made for keyboard playing, but some people in the discord server play with controllers with no problems.
 

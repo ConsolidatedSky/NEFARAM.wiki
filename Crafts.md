@@ -1,12 +1,11 @@
 Here are the most advanced changes where I patched the mods, especially quest requirements to craft the outfits.
 The changes not mentioned are logical (eg: to craft a glass armor variant from a mod you need the corresponding perk).
 Without any perk you can craft any iron/hide level outfits and weapons, including modded ones.
-Keep in mind this is only to craft them, you can aquire some of them at vendors or enemies.
+Keep in mind this is only to craft them, you can acquire some of them at vendors or enemies.
 Press Ctrl+F to search for an outfit in particular.
 
 # Changes in Vanilla Crafts
 
-	
 ### Clothing
 
 Craft at tanning rack
@@ -283,7 +282,7 @@ Big one, more stuff will get added when I have ideas on where to place them
 
 Removed the museum
 
-To craft add yourself the book 'Ninirim Outfits Recipe Book' (not balanced, OP stuff)
+Perk : Lore Breaker Smithing
 
 Added so far to : 'Adventurer' in Bleak Falls Barrow
 		
@@ -323,7 +322,7 @@ Can craft equipment repair kit at forge, sold by blacksmiths
 
 ### [Akaviri Hats](https://www.nexusmods.com/skyrimspecialedition/mods/83975)
 
-Perk : Basic smithing
+Perk : Basic Smithing
 
 + Main Quest 'Alduin's Wall' for Blades variants
 
@@ -332,3 +331,7 @@ Sold by khajits
 ### [ZaZ Items](https://www.loverslab.com/files/file/5957-zaz-animation-packs-for-se/)
 
 Can craft some after finishing the 'Olava's Niece' quest from Diary of Mine
+
+### [Cosplay Pack](https://www.nexusmods.com/skyrimspecialedition/mods/90892)
+
+Perk : Lore Breaker Smithing

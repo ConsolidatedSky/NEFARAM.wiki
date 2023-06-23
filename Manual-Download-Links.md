@@ -2,8 +2,6 @@
 
 [1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
-[1566322612_DiaryOfMine4.7.3_SEandLE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
-
 [636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
 
 [Acheron Extension Library 1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)

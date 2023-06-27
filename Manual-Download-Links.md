@@ -38,7 +38,7 @@
 
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
-[Heat & Hunger](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
+[Heat and Hunger - v2.0 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
 
 [Hel Rising v1.10SE.7z](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/)
 

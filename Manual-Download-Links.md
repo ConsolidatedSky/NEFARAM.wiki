@@ -96,8 +96,6 @@
 
 [SubmissiveLolaResubmission 2.0.64.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
-[Succubus Heart SE 4.11 DEV.7z](https://www.loverslab.com/files/file/6350-succubus-heart-se/)
-
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)

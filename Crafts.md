@@ -324,7 +324,7 @@ Can craft equipment repair kit at forge, sold by blacksmiths
 
 Perk : Basic Smithing
 
-+ Main Quest 'Alduin's Wall' for Blades variants
+Main Quest 'Alduin's Wall' for Blades variants
 
 Sold by khajits
 

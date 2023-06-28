@@ -104,5 +104,5 @@
 
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
-[YameteKudasai - 2.1.2.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.1.2.5.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 

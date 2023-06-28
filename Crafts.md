@@ -335,3 +335,9 @@ Can craft some after finishing the 'Olava's Niece' quest from Diary of Mine
 ### [Cosplay Pack](https://www.nexusmods.com/skyrimspecialedition/mods/90892)
 
 Perk : Lore Breaker Smithing
+
+### [KSO Mage Robes](https://www.nexusmods.com/skyrimspecialedition/mods/91460)
+
+Perk : Basic Smithing + Mage Guild quest 'First Lessons'
+
+Worn by a couple NPCs in the College

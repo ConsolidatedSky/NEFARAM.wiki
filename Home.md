@@ -139,7 +139,8 @@ And quests : [Amorous adventures](https://www.loverslab.com/topic/109518-amorous
 Aaand lots of ambiant stuff surrounding the dark and harsh society that is Skyrim during a civil war.
 
 ### About immersion
-I tried to keep all the mods above as integrated as possible into the game and not feel too out of place, but some of them would require extensive patching to remove the way out there stuff, so some things like dialogue or some Devious Devices outfits can feel out of place but the trade-off is usually worth it.
+I tried to keep all the mods above as integrated as possible into the game and not feel too out of place, but some of them would require extensive patching to remove the way out there stuff,
+ so some things like dialogue or some Devious Devices outfits can feel out of place but the trade-off is usually worth it.
 
 # Installation
 
@@ -148,10 +149,13 @@ It is recommended to have have Nexus Premium, or you will have to do a lot of cl
 ### Requirements
 Latest Version of Skyrim Anniversary Edition WITH all the paid Creation Club content : **>>>> [THIS](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/) <<<<**
 
-Check the [AVO Systems requirements](https://github.com/The-Animonculory/Animonculory-Visual-Overhaul#system-requirements).
-NEFARAM requires a more CPU power than that, expect it to be ~20% more resource demanding than AVO. As for the graphics card, 8GB Vram would be fine.
+Recommended for 1080p/60fps:
 
-**Increase your pagefile** (recommended : 40 GB).
+    i7 9700k or AMD 3600x
+    16GB DDR4 Ram + **40GB Pagefile**
+    SSD
+    RTX 2060 (8GB vram minimum is advised!)
+
 
 Size : 190 GB ( and another 140 for the downloads). Put the modlist on an SSD please.
 

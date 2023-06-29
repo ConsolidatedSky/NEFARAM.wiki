@@ -152,7 +152,7 @@ Latest Version of Skyrim Anniversary Edition WITH all the paid Creation Club con
 Recommended for 1080p/60fps:
 
     i7 9700k or AMD 3600x
-    16GB DDR4 Ram + **40GB Pagefile**
+    16GB DDR4 Ram + 40GB Pagefile
     SSD
     RTX 2060 (8GB vram minimum is advised!)
 

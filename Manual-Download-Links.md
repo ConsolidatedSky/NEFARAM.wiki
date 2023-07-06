@@ -96,7 +96,7 @@
 
 [SoS Uncloaked.zip](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
 
-[SubmissiveLolaResubmission 2.0.64.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.0.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 

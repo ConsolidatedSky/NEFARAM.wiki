@@ -36,6 +36,8 @@
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
+[Deviously Vanilla Voicepack](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
+
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)

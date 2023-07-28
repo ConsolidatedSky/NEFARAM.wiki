@@ -30,7 +30,7 @@
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
-[Devious Lore SE v3.0.0.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
+[Devious Lore SE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
 [Deviously Enchanted Chests SE 3.11.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
 

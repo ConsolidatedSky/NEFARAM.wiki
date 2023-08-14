@@ -23,7 +23,6 @@
   - [Play the list !](#final-steps)
     - [Final notes](#final-notes-and-tips-very-important-read-all-)
     - [Resources (like keyboard layout)](#resources)
-    - [Known Bugs](#known-bugs)
   - [Updating NEFARAM](#updating-the-modlist)
   - [Credits](#credits)
 
@@ -265,13 +264,6 @@ Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocki
 
 HUD layout information :
 ![alt text](https://github.com/ConsolidatedSky/NEFARAM/blob/main/hudinfo.png)
-
-# Known Bugs
-I couldnt test thoroughly all the quests I put in there, so there might be some bugs there (especially the loverlab quests, full of good ideas but the execution is variable).
-
-Fighting with the arms bound has funky animations because Devious Devices was made for FNIS and this modlist uses Nemesis.
-
-If you try to sell equipped devious devices to merchants, you get the money and keep the device. So infinite money. So don't cheat. Or do it, its your game.
 
 # Updating the modlist
 

@@ -256,6 +256,8 @@ Feel free to edit the MCMs of mods, most do not pose issues apart from gameplay 
 
 Save often but not too much : **avoid saving during combat or just before you load through a door**. F5 now does a full save.
 
+To change the position of your weapons (like if you want your sword on your back or dagger on the hip), press Shift+Backspace>View>Gear Nodes>Placement.
+
 #### You're DONE ! You can finally play :)
 
 # Resources

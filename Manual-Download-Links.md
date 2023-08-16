@@ -5,10 +5,6 @@
 [636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
 
 [Acheron Extension Library 1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
-	
-[Acheron - Simple Rescue-0.6.1.zip](https://www.loverslab.com/files/file/26640-simple-outcomes-for-acheron/)
-
-[Acheron - Simple Slavery-0.9.1.zip](https://www.loverslab.com/files/file/26640-simple-outcomes-for-acheron/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
@@ -94,9 +90,11 @@
 
 [Simple Slavery Plus Plus 6.3.19 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
+[SLAL_Billyy_Animations v6.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+
 [SoS Uncloaked.zip](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
 
-[SubmissiveLolaResubmission 2.1.0.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.2.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
@@ -106,5 +104,5 @@
 
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
-[YameteKudasai - 2.1.2.5.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai Voicepack](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 

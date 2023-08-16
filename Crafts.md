@@ -341,3 +341,11 @@ Perk : Lore Breaker Smithing
 Perk : Basic Smithing + Mage Guild quest 'First Lessons'
 
 Worn by a couple NPCs in the College
+
+### [Simple Wearable Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/58464?tab=description)
+
+Iron Lantern : No Perk
+
+Achemist Lantern : Herbalist Perk (Alchemy)
+
+Magic Lantern : Artificer Perk (Enchanting)

@@ -68,7 +68,7 @@
 
 [SLHH Expansion.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSFFameComments v3.31 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
+[SLSFFameComments v3.41 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
 [SLWidgets 2.0.8 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
 

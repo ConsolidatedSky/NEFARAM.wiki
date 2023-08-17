@@ -4,7 +4,7 @@
 
 [636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
 
-[Acheron Extension Library 1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
+[Acheron Extension Library 1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 

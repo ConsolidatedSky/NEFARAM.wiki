@@ -58,6 +58,10 @@
 
 [PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
 
+[Practical Defeat v0.2.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
+
+[Practical Defeat Voices](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
+
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
 [Radiant Prostitution-Gigolo SE v7.0.4.7z](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
@@ -70,7 +74,7 @@
 
 [SLHH Expansion.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSFFameComments v3.41 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
+[SLSFFameComments v3.5 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
 [SLWidgets 2.0.8 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
 
@@ -106,5 +110,5 @@
 
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
-[YameteKudasai Voicepack](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
+[YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 

@@ -218,19 +218,9 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 3. Click on 'Play NEFARAM' on the top right when you're ready !
 4. And finally load the savegame called 'NEFARAM_Start_(Version)'. Press Enter when you're in the game, after that instructions will be on screen. The mod uses [Skyrim Unbound](https://www.nexusmods.com/skyrimspecialedition/mods/27962?tab=description). I recommend you read the decription.
 
-#### You're DONE ! You can finally play :)
+#### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) page for more information on how to play the list.
 
-## Final notes and tips (VERY IMPORTANT READ ALL) :
-
-
-To play a male gender character, do the following :
-1. Create your character
-2. Press 'Stay Here'
-3. Press Escape > Mod Configuration > MCM Recorder > MALE CHARACTER
-4. Follow the instructions. You will get popups just click OK on them all.
-5. Done !
-
-
+You're DONE ! You can finally play :)
 
 # Updating the modlist
 

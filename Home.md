@@ -246,6 +246,8 @@ You can hide quests you dont want to do with [Hide your quests](https://www.nexu
 
 Press Shift while interacting with stuff to access more options.
 
+To play a futa character, you need to go into the Schlongs of Skyrim MCM and add yourself a schlong. You can also enable the possibility of finding futanari NPCs.
+
 Press G for the Survival Wheel, with tons of useful actions to do. The 'Status' one especially.
 
 I removed most weird conditions like books to craft armors from mods or chests with the armors placed in the world : you usually need just the right smithing perk and sometimes a quest completed ([Stormcloak gear](https://www.nexusmods.com/skyrimspecialedition/mods/60530) if you join the stormcloaks, [Brotherhood bandoliers](https://www.nexusmods.com/skyrimspecialedition/mods/67796) if you join them etc...), at merchants, or worn by NPCs. [Here](https://github.com/ConsolidatedSky/NEFARAM/wiki/Crafts) is the full list of changes.
@@ -257,6 +259,8 @@ Feel free to edit the MCMs of mods, most do not pose issues apart from gameplay 
 Save often but not too much : **avoid saving during combat or just before you load through a door**. F5 now does a full save.
 
 To change the position of your weapons (like if you want your sword on your back or dagger on the hip), press Shift+Backspace>View>Gear Nodes>Placement.
+
+You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/)
 
 #### You're DONE ! You can finally play :)
 

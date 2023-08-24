@@ -214,9 +214,9 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 1. Open ModOrganizer.exe in the main folder of the modlist
 2. You can enable or disable optional settings in the *OPTIONAL MODS* category in the left pane.
 3. Click on 'Play NEFARAM' on the top right when you're ready !
-4. And finally load the savegame called 'NEFARAM_Start_(Version)'. Press Enter when you're in the game, after that instructions will be on screen. The mod uses [Skyrim Unbound](https://www.nexusmods.com/skyrimspecialedition/mods/27962?tab=description). I recommend you read the decription.
+4. And finally load the savegame called 'NEFARAM_Start_(Version)'. Press Enter when you're in the game, after that instructions will be on screen.
 
-#### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) page for more information on how to play the list.
+### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) page for more information on how to play the list.
 
 You're DONE ! You can finally play :)
 

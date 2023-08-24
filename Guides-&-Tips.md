@@ -32,7 +32,7 @@ Save often but not too much : **avoid saving during combat or just before you lo
 
 To change the position of your weapons (like if you want your sword on your back or dagger on the hip), press Shift+Backspace>View>Gear Nodes>Placement.
 
-You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/)
+You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/).
 
 # Resources
 Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 

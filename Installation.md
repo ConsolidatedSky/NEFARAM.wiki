@@ -21,8 +21,6 @@
     - [Downloading and Installing NEFARAM](#downloading-and-installing-nefaram)
     - [Problems with installation](#problems-with-installation)
   - [Play the list !](#final-steps)
-    - [Final notes](#final-notes-and-tips-very-important-read-all-)
-    - [Resources (like keyboard layout)](#resources)
   - [Updating NEFARAM](#updating-the-modlist)
   - [Credits](#credits)
 

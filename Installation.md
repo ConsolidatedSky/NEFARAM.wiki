@@ -88,8 +88,6 @@ Survival is an important aspect of this modlist, but your whole gameplay will no
 
 ### Disclamer
 
-OPTIONAL creature support.
-
 Non-consent(Rape) is limited-ish and you usually have a way avoid it and have trade-offs, but due to the sheer number of loverslab mods there might be some scenarios that slipped through. There is however slavery both of you and others but you will see it coming (more or less).
 
 You need to be at least 18 Years Old to play the modlist.

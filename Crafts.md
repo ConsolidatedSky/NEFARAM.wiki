@@ -340,6 +340,8 @@ Perk : Lore Breaker Smithing
 
 Perk : Basic Smithing + Mage Guild quest 'First Lessons'
 
+Achmaghe robes : quest 'Eye of Magnus'
+
 Worn by a couple NPCs in the College
 
 ### [Simple Wearable Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/58464?tab=description)
@@ -349,3 +351,9 @@ Iron Lantern : No Perk
 Achemist Lantern : Herbalist Perk (Alchemy)
 
 Magic Lantern : Artificer Perk (Enchanting)
+
+###[Piercings of The Divines](https://www.nexusmods.com/skyrimspecialedition/mods/101112)
+
+Perk : Journeyman smithing
+
+Distributed as random loot

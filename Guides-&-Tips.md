@@ -37,7 +37,7 @@ You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/s
 
 You can set CPU affinity for the game, which improves performance a bit, by clicking here in MO2 : 
 
-![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd)
+![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd) bla
 
 # Resources
 Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 

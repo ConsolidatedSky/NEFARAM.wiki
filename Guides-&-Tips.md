@@ -36,6 +36,7 @@ To change the position of your weapons (like if you want your sword on your back
 You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/).
 
 You can set CPU affinity for the game, which improves performance a bit, by clicking here in MO2 : 
+
 ![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd)
 
 # Resources

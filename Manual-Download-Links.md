@@ -4,7 +4,7 @@
 
 [636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
 
-[Acheron Extension Library 1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
+[Acheron Extension Library 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
@@ -50,15 +50,13 @@
 
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
-[OLD_The Trappings of Fate v1.1.1](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
-
 [ParadiseHallsEnhanced(PAHE)SSE_8.1.6_Fomod.7z](https://www.loverslab.com/files/file/6305-paradise-halls-enhanced-pahe-special-edition-with-the-customary-addons/)
 
 [PAH_AndYouGetASlave_0.63b_SSE.7z](https://www.loverslab.com/files/file/4318-pah-and-you-get-a-slave-lese/)
 
 [PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
 
-[Practical Defeat v0.2.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
+[Practical Defeat v0.3.0.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
 
 [Practical Defeat Voices](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
 
@@ -76,9 +74,11 @@
 
 [SLSFFameComments v3.5 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
-[SLWidgets 2.0.8 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
+[SLWidgets 2.0.9 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
 
 [Schlongs_of_Skyrim_SE - v1.1.4.rar](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
+
+[Sexlab Aroused NG v0.2.0.7z](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
 
@@ -94,13 +94,15 @@
 
 [Sexlab Survival 0.685 BETA (14-Mar-2022).7z](https://www.loverslab.com/blogs/entry/12799-mod-features/?tab=comments#comment-54218) (Scroll down a bit to see the attachement file)
 
-[Simple Slavery Plus Plus 6.3.19 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
+[Simple Slavery Plus Plus 6.3.20 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
 [SLAL_Billyy_Animations v6.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
 [SoS Uncloaked.zip](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
 
 [SubmissiveLolaResubmission 2.1.2.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+
+[2023_04_23_The Trappings of Fate v1.2.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
@@ -111,4 +113,6 @@
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
+
+[YameteKudasai - 2.1.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 

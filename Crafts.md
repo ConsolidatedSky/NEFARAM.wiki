@@ -352,7 +352,7 @@ Achemist Lantern : Herbalist Perk (Alchemy)
 
 Magic Lantern : Artificer Perk (Enchanting)
 
-###[Piercings of The Divines](https://www.nexusmods.com/skyrimspecialedition/mods/101112)
+### [Piercings of The Divines](https://www.nexusmods.com/skyrimspecialedition/mods/101112)
 
 Perk : Journeyman smithing
 

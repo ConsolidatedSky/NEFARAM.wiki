@@ -96,7 +96,7 @@
 
 [SexLabFrameworkSE_v163.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v164c-010722/)
 
-[Sexlab - Cum Overlays v2.8 (20-Oct-2020).7z](https://www.loverslab.com/files/file/14676-sexlab-cum-overlays/)
+[Sexlab Cum Overlays Extended v0.0.16.7z](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
 
 [Sexlab Confabulation SE V1.7.4.zip](https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/)
 

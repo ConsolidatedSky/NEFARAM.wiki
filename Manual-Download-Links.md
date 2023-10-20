@@ -102,7 +102,7 @@
 
 [Sexlab Framework Sound Replacer AIO.7z](https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer)
 
-[SLS : Sexlab Survival 0.685 BETA (14-Mar-2022) SE.7z](https://www.loverslab.com/topic/149018-wartimes-a-daughters-tale-le-alternate-start-scenario/?do=findComment&comment=3463767) (Scroll down a bit to see the attachement file)
+[SLS : Sexlab Survival 0.685 BETA (14-Mar-2022) SE.7z](https://www.loverslab.com/topic/149018-wartimes-a-daughters-tale-le-alternate-start-scenario/?do=findComment&comment=3463767) (Look down a bit to see the file)
 
 [Simple Slavery Plus Plus 6.3.20 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 

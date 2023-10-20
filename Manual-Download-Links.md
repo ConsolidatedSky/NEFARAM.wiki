@@ -62,7 +62,7 @@
 
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
-[Radiant Prostitution-Gigolo SE v7.0.4.7z](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
+[Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
 
 [SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 

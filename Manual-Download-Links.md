@@ -36,6 +36,8 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
+[Devious Devices NG v0.3.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
@@ -56,7 +58,7 @@
 
 [Inventory Interface Information Injector (I4) - Devious Devices Patch 7](https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/)
 
-[Laura's Bondage Shop v3.42 SE version - By aurreth.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
+[Laura's Bondage Shop v3.43 SE version - By tznvlw.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
@@ -68,9 +70,11 @@
 
 [PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
 
-[Practical Defeat v0.3.0.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
+[Practical Defeat v0.4.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
 
 [Practical Defeat Voices](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
+
+[Pyramid Utils v0.2.1.7z](https://www.loverslab.com/files/file/31472-pyramid-utils/)
 
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
@@ -86,11 +90,7 @@
 
 [SLSFFameComments v3.5 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
-[SLWidgets 2.0.9 (SE).zip](https://www.loverslab.com/files/file/19148-sl-widgets/)
-
-[Schlongs_of_Skyrim_SE - v1.1.4.rar](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
-
-[Sexlab Aroused NG v0.2.0.7z](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
+[Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
 
@@ -104,23 +104,19 @@
 
 [Sexlab Framework Sound Replacer AIO.7z](https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer)
 
-[SLS : Sexlab Survival 0.685 BETA (14-Mar-2022) SE.7z](https://www.loverslab.com/topic/149018-wartimes-a-daughters-tale-le-alternate-start-scenario/?do=findComment&comment=3463767) (Look down a bit to see the file)
+[Sexlab Survival 0.685 BETA SE (14-Mar-2022).7z](https://www.loverslab.com/blogs/entry/20175-sl-survival/)
 
-[Simple Slavery Plus Plus 6.3.20 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
+[Simple Slavery Plus Plus 6.3.21 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
-[SLAL_Billyy_Animations v6.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+[SLAL_Billyy_Animations v7.5 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
-[SoS Uncloaked.zip](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
-
-[SubmissiveLolaResubmission 2.1.2.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.3.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [2023_04_23_The Trappings of Fate v1.2.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
-[TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
-
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
-[TroublesofHeroineSE2.7.3.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
+[TroublesofHeroineSE2.8.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 

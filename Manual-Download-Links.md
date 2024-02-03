@@ -90,6 +90,8 @@
 
 [SLSFFameComments v3.5 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
+[Sexlab Approach Redux](https://www.loverslab.com/files/file/26994-sexlab-approach-redux/)
+
 [Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
@@ -109,6 +111,8 @@
 [Simple Slavery Plus Plus 6.3.21 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
 [SLAL_Billyy_Animations v7.5 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+
+[SL Nights-2.2.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SubmissiveLolaResubmission 2.1.3.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 

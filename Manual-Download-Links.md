@@ -74,8 +74,6 @@
 
 [Practical Defeat Voices](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
 
-[Pyramid Utils v0.2.1.7z](https://www.loverslab.com/files/file/31472-pyramid-utils/)
-
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)

@@ -186,6 +186,8 @@ Sellable at general goods and blacksmiths
 
 ### [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917)
 
+Bruma items craft require having visited Bruma
+
 Bruma bandit armors worn by some bandits in Skyrim (rarely)
 	
 ### [KS Hairdos SMP (Wigs)](https://www.nexusmods.com/skyrimspecialedition/mods/31300)

@@ -359,3 +359,7 @@ Magic Lantern : Artificer Perk (Enchanting)
 Perk : Journeyman smithing
 
 Distributed as random loot
+
+### [Satisfactory Facial Piercings](https://www.nexusmods.com/skyrimspecialedition/mods/76879)
+
+Perk : Journeyman smithing

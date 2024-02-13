@@ -48,6 +48,8 @@
 
 [Deviously Vanilla Voicepack](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
+[Diary Of Mine 4.9.1_SEandLE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
+
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)

@@ -66,6 +66,8 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
+[Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
+
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
 [ParadiseHallsEnhanced(PAHE)SSE_8.1.6_Fomod.7z](https://www.loverslab.com/files/file/6305-paradise-halls-enhanced-pahe-special-edition-with-the-customary-addons/)

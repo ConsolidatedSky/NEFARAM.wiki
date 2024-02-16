@@ -12,15 +12,13 @@ In the Sexlab MCM you can set the sexual orientation of your character.
 
 All debug spells are located in your [Powers Keyring](https://www.nexusmods.com/skyrimspecialedition/mods/42949) Power.
 
-Temper or have someone temper your weapons, or they can break !
-
 The [Notification Log](https://www.nexusmods.com/skyrimspecialedition/mods/27707) MCM is very useful to read what you might've missed ingame.
 
 You can hide quests you dont want to do with [Hide your quests](https://www.nexusmods.com/skyrimspecialedition/mods/50125).
 
 Press Shift while interacting with stuff to access more options.
 
-To play a Futa character, you need to go into the Schlongs of Skyrim MCM to configure it as you want.
+To play a Futa character, you need to go into T.N.G. MCM and configure it as you want.
 
 I removed most weird conditions like books to craft armors from mods or chests with the armors placed in the world : you usually need just the right smithing perk and sometimes a quest completed ([Stormcloak gear](https://www.nexusmods.com/skyrimspecialedition/mods/60530) if you join the stormcloaks, [Brotherhood bandoliers](https://www.nexusmods.com/skyrimspecialedition/mods/67796) if you join them etc...), at merchants, or worn by NPCs. [Here](https://github.com/ConsolidatedSky/NEFARAM/wiki/Crafts) is the full list of changes.
 
@@ -31,7 +29,6 @@ Feel free to edit the MCMs of mods, most do not pose issues apart from gameplay 
 Save often but not too much : **avoid saving during combat or just before you load through a door**. F5 now does a full save.
 
 To change the position of your weapons (like if you want your sword on your back or dagger on the hip), press Shift+Backspace>View>Gear Nodes>Placement.
-
 
 You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/).
 

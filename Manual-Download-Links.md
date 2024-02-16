@@ -84,6 +84,8 @@
 
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
 
+[REALORE SKIN ULTIMA - TRX patch.7z](https://www.loverslab.com/files/file/28632-futanari-textures-for-realore-skin-ultima/)
+
 [SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
 [SLAL Animations By Leito](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
@@ -125,6 +127,8 @@
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
 [TroublesofHeroineSE2.8.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
+
+[TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 

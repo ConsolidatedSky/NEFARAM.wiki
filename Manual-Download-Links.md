@@ -116,7 +116,7 @@
 
 [SLAL_Billyy_Animations v7.5 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
-[SL Nights-2.2.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SL Nights-2.4.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SubmissiveLolaResubmission 2.1.3.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 

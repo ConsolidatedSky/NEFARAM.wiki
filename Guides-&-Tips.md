@@ -38,7 +38,7 @@ You can set CPU affinity for the game, which improves performance a bit, by clic
 
 # Resources
 Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 
-![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/NEFARAM%20Keyboard%200.8.png)
+![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/Keyboard%20NEF14.png)
 
 HUD layout information :
 ![alt text](https://github.com/ConsolidatedSky/NEFARAM/blob/main/hudinfo.png)

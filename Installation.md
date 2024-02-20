@@ -196,7 +196,7 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 	- If you did, then you need to run the base game at least once into the menu for it to download the files.
 
 - Faulty Curios (Wabbajack.Installer.StandardInstaller Unable to download Data_ccBGSSSE037-Curios.bsa and/or .esl)
-	- Go to you Steam installation folder of Skyrim, delete both ccBGSSSE037-Curios.bsa **and .esp** and verify game integrity.
+	- Go to your Steam installation folder of Skyrim, delete both ccBGSSSE037-Curios.bsa **and .esp** and verify game integrity.
 
 - Wabbajack could not find my game folder :
 	- Either buy the game or go back to the [Pre-Installation](#pre-installation) step.

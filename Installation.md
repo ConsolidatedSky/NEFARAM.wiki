@@ -41,7 +41,7 @@ Based on [Animonculory Visual Overhaul Version 1.3](https://github.com/The-Animo
 
 # Main Mods you should know about
 
-Full modlist : [Click Here](https://loadorderlibrary.com/lists/nefaram)
+Full modlist : [Click Here](https://loadorderlibrary.com/lists/nefaram) (may be outdated)
 
 ### Visuals
 Based on [Animonculary Visual Overhaul 1.3](https://github.com/The-Animonculory/Animonculory-Visual-Overhaul/blob/main/Readme.md) (very gorgeous yet performance friendly) modified.
@@ -134,8 +134,7 @@ And quests : [Amorous adventures](https://www.loverslab.com/topic/109518-amorous
 Aaand lots of ambiant stuff surrounding the dark and harsh society that is Skyrim during a civil war.
 
 ### About immersion
-I tried to keep all the mods above as integrated as possible into the game and not feel too out of place, but some of them would require extensive patching to remove the way out there stuff,
- so some things like dialogue or some Devious Devices outfits can feel out of place but the trade-off is usually worth it.
+I tried to keep all the mods above as integrated as possible into the game and not feel too out of place, but some of them would require extensive patching to remove the way out there stuff, so some things like dialogue or some Devious Devices outfits can feel out of place but the trade-off is usually worth it.
 
 # Installation
 
@@ -152,7 +151,7 @@ Recommended for 1080p/60fps:
     RTX 2060 (8GB vram minimum is advised!)
 
 
-Size : 190 GB ( and another 140 for the downloads). Put the modlist on an SSD please.
+Size : 190 GB ( and another 160 for the downloads). **Put the modlist on an SSD please.**
 
 Made for keyboard playing, but some people in the discord server play with controllers with no problems.
 
@@ -161,16 +160,14 @@ Made for keyboard playing, but some people in the discord server play with contr
 Prior to installing NEFARAM, please complete the following steps.
 
 1. Install [Visual C++ x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) & [.Net Runtime v5 desktop x64](https://dotnet.microsoft.com/download/dotnet/5.0/runtime).
-2. Change Skyrim so it does not [automatically update](https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C#disable),
-3. Fully uninstall Skyrim by deleting the folder and the Skyrim Special edition folder inside \Documents\My Games\.
-4. Reinstall Skyrim **in english language** into a location that is not Program files. Somewhere like `C:\Games` is a good location.
-5. Start the game once and let it do the graphics check. Do not worry about the settings as it will be replaced during installation.
-6. You also need to start the games to the main menu in order to download all the creations.
-7. You need to have a [LoversLab](https://www.loverslab.com/) account
+2. Verify local file of your Skyrim installation. **Make sure it is set to english language**
+3. Start the game once and let it do the graphics check. Do not worry about the settings as it will be replaced during installation. Press Play.
+4. The game will download the creations. If you tab out the downloads will pause.
+5. You also need to have a [LoversLab](https://www.loverslab.com/) account
 
 #### Installing Wabbajack
 
-Once you have completed pre-installation, download the [latest version of Wabbajack]((https://github.com/wabbajack-tools/wabbajack/releases)) and place it in a folder such as `C:\Games\Wabbajack`. Do not place it in program files, on your desktop or in your downloads folder. I recommend placing it on an SSD as it will work quicker on there.
+Once you have completed pre-installation, download the [latest version of Wabbajack]((https://github.com/wabbajack-tools/wabbajack/releases)) and place it in a folder such as `C:\Games\Wabbajack`. Do not place it in program files, on your desktop or in your downloads folder. Placing it on an SSD will lower the installation time by a big big factor.
 
 #### Downloading and Installing NEFARAM
 
@@ -194,12 +191,12 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 - Could not download x :
 	- Big files can fail to download due to connection issues. You can either run wabbajack again or download the file manually. If you decide to manually download it, make sure to place it in the same place as the other downloads.
 
-- Unable to download Tools_HavokBehaviorPostProcess_readme.txt (GameFileSourceDownloader+State|SkyrimSpecialEdition|1.6.353.0|tools\havokbehaviorpostprocess\readme.txt) :
-	- Install the [Creation Kit](https://store.steampowered.com/app/1946180/Skyrim_Special_Edition_Creation_Kit/)
-
 - Missing Creation Club content (GameFileSourceDownloader+State|SkyrimSpecialEdition|1.6.640.0|data\ccvsvsse004-beafarmer.esl) and others :
 	- Get the [Anniversary Edition](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/)
 	- If you did, then you need to run the base game at least once into the menu for it to download the files.
+
+- Faulty Curios (Wabbajack.Installer.StandardInstaller Unable to download Data_ccBGSSSE037-Curios.bsa and/or .esl)
+	- Go to you Steam installation folder of Skyrim, delete both ccBGSSSE037-Curios.bsa **and .esp** and verify game integrity.
 
 - Wabbajack could not find my game folder :
 	- Either buy the game or go back to the [Pre-Installation](#pre-installation) step.
@@ -220,7 +217,7 @@ You're DONE ! You can finally play :)
 
 # Updating the modlist
 
-Before updating, please check the changelog and back up your saves. You may need to start a new game after certain updates.
+Before updating, please check the changelog and **back up your saves. You may need to start a new game after certain updates.**
 
 Updating is like installing the list. Simply make sure your paths are the same and tick the `overwrite existing modlist` button. **Note**: Any mods you have added will be deleted when updating unless you add [NoDelete] in front of your custom mods' names.
 

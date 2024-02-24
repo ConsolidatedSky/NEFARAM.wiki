@@ -120,9 +120,11 @@
 
 [SL Nights-2.4.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
-[SubmissiveLolaResubmission 2.1.3.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.4.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [2023_04_23_The Trappings of Fate v1.2.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+
+[2023_07_24_The Trappings of Fate v1.2.0 xVASynth Voices by krzp.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
@@ -130,7 +132,7 @@
 
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
-[Valerica Lust of a Mother 1.22a Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
+[Valerica Lust of a Mother 1.24 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 

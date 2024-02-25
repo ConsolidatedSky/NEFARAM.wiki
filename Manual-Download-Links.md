@@ -14,8 +14,6 @@
 
 [1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
-[636039181_MNCABC-FluffworksPatchv0.2.rar](https://www.loverslab.com/files/file/22394-more-nasty-critters-animated-beasts-cocks-fluffworks-patch/)
-
 [Acheron Extension Library 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
@@ -35,8 +33,6 @@
 [Damsels in Distress - SE (1) - Spoils of War v2.3 ESL KS Hairs.7z](https://www.loverslab.com/files/file/20227-damsels-in-distress-se-1-spoils-of-war/)
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
-
-[Devious Devices NG v0.3.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 

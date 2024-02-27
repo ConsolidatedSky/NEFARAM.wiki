@@ -2,7 +2,7 @@
 
 [BakaFactory ABC LE SE.7z](https://drive.google.com/file/d/17Ox4I4P0rJUIHCPltum-iq8JTBx-vA9j/view)
 
-[[Dint999] HairPack02 SSE 1.10 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
+[[Dint999] HairPack02 SSE 1.11 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
 
 [[Dint999] BDOR Hairs SSE 0.15.7z](https://drive.google.com/file/d/1vWIbrO7nHgW27HbjXBxMjuM3sJDitAF9)
 

@@ -74,7 +74,7 @@
 
 [Practical Defeat v0.4.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
 
-[Practical Defeat Voices](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
+[PD_Voicepack_0.3.1.7z](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
 
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 

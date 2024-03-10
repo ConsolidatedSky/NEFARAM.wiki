@@ -20,8 +20,6 @@
 
 [BaboDialogue 5.40.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
 
-[Baka Motion Data Pack.7z](https://www.loverslab.com/files/file/26992-baka-motion-data-pack/)
-
 [Bakafactory SLAL Animations](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
 
 [Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)

@@ -18,7 +18,7 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
-[BaboDialogue.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
+[BaboDialogue 5.40.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
 
 [Baka Motion Data Pack.7z](https://www.loverslab.com/files/file/26992-baka-motion-data-pack/)
 

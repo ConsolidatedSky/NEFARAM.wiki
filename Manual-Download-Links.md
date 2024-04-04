@@ -18,9 +18,9 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
-[BaboDialogue 5.40.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
+[BaboDialogue.7z](https://www.loverslab.com/files/file/17496-babodialogue/)
 
-[Bakafactory SLAL Animations](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
+[BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
 
 [Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)
 
@@ -110,7 +110,7 @@
 
 [Simple Slavery Plus Plus 6.3.21 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
-[SLAL_Billyy_Animations v7.5 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+[SLAL_Billyy_Animations v7.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
 [SL Nights-2.4.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 

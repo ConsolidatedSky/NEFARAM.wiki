@@ -78,8 +78,6 @@
 
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
 
-[REALORE SKIN ULTIMA - TRX patch.7z](https://www.loverslab.com/files/file/28632-futanari-textures-for-realore-skin-ultima/)
-
 [SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
 [SLAL Animations By Leito](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
@@ -112,7 +110,7 @@
 
 [SLAL_Billyy_Animations v7.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
-[SL Nights-2.4.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SL Nights-2.4.1.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SubmissiveLolaResubmission 2.1.4.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 

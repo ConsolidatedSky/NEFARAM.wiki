@@ -1,5 +1,7 @@
 # please read everything below so at least it will be in the back of your head when you play.
 
+Ingame, Press F11 for a list of Key Bindings !!!
+
 There are other optional settings you can enable in the 'MCM Recorder' mod.
 
 I recommend playing as the dragonborn in the NEFARAM START MCM, because a lot of NPCs and Quests will still reference you as dragonborn, unless you can make some RP about it (Some of the new followers can 'act' as Dragonborn as you will discover... ).

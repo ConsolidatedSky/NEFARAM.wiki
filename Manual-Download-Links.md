@@ -54,7 +54,7 @@
 
 [Inventory Interface Information Injector (I4) - Devious Devices Patch 7](https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/)
 
-[Licenses - Voices 1.12 - With Dialogue Patch.zip](https://www.loverslab.com/files/file/31635-licenses-player-oppression-voices/)
+[Licenses - Voices 1.13 - With Dialogue Patch.zip](https://www.loverslab.com/files/file/31635-licenses-player-oppression-voices/)
 
 [Laura's Bondage Shop v3.43 SE version - By tznvlw.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
 

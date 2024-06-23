@@ -89,7 +89,7 @@
 
 [SLHH Expansion.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSFFameComments v3.5 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
+[SLSFFameComments v3.6 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
 
 [Sexlab Approach Redux](https://www.loverslab.com/files/file/26994-sexlab-approach-redux/)
 
@@ -111,15 +111,15 @@
 
 [Simple Slavery Plus Plus 6.3.21 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
-[SLAL_Billyy_Animations v7.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+[SLAL_Billyy_Animations v7.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
-[SL Nights-2.4.1.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SL Nights-2.4.4.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SubmissiveLolaResubmission 2.1.4.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
-[2023_04_23_The Trappings of Fate v1.2.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_03_06_The Trappings of Fate v2.0.2 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
-[2023_07_24_The Trappings of Fate v1.2.0 xVASynth Voices by krzp.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_02_28_The Trappings of Fate v2.0.0 Voice Pack (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 

@@ -115,11 +115,13 @@
 
 [SL Nights-2.4.4.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
+[SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
+
 [SubmissiveLolaResubmission 2.1.4.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
-[2024_03_06_The Trappings of Fate v2.0.2 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_03_06_The Trappings of Fate v2.0.3 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
-[2024_02_28_The Trappings of Fate v2.0.0 Voice Pack (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_07_22_The Trappings of Fate v2.0.3 Voiced.zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 

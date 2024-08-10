@@ -38,7 +38,7 @@
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
-[Deviously Enchanted Chests SE 3.21.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
+[Deviously Enchanted Chests SE 3.214.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
@@ -61,7 +61,7 @@
 
 [Licenses - Voices 1.13.zip](https://www.loverslab.com/files/file/31635-licenses-player-oppression-voices/)
 
-[Laura's Bondage Shop v3.50 SSE version - by Kitty Kisara.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
+[Laura's Bondage Shop v3.51 SSE version - by Kitty Kisara.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
@@ -119,7 +119,7 @@
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.4.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.6.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [2024_07_22_The Trappings of Fate v2.0.3 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

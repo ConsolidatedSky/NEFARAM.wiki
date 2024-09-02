@@ -43,6 +43,7 @@ Journeyman smithing
 
 # Added Outfits & Items
 
+
 ### [Tamriel Distribution](https://www.nexusmods.com/skyrimspecialedition/mods/71372)
 Some Creation Club Items are now sold by vendors, mostyly Khajiit caravans, and East Empire company traders
 
@@ -139,6 +140,8 @@ Now light armor with stats like leather
 reduced value
 
 Perk : Intermediate smithing (Only cuirasses are craftable) (and only Gold,Red,Blue,White)
+
+Sold by : Warmaiden's, Solitude
 	
 ### [Vanilla Chokers and earrings](https://www.rektasmarket.com/post/vanilla-chokers-earrings)
 
@@ -196,6 +199,8 @@ Wigs craftable at tanning racks
 Need scissors in inventory which are found in nordic ruins (vanilla), sometimes sold by merchants or craftable at forge (both added by me)
 
 made clothes (was light armor)
+
+Sold by : Hjera, Solitude
 	
 ### [HDT-SMP Hair and Wigs](https://www.nexusmods.com/skyrimspecialedition/mods/43120)
 
@@ -210,12 +215,16 @@ Nerf Armor to Elven values
 Nerfed books
 
 Worn by Serana (also gave her a Dark Dagger instead of Elven)
+
+Sold by : Ronthil, Castle Volhikar
 	
 ### [COCO Pinup Cheongsam](https://www.patreon.com/Rektas)
 
 Book to craft sold by Nelacar (college)
 
 Default variant worn by Mirabelle Ervine
+
+Sold by : Fallion, Morthal
 	
 ### [Northern God Armor](https://www.nexusmods.com/skyrimspecialedition/mods/63772)
 
@@ -274,6 +283,8 @@ Rebalanced values
 
 Worn By Grooella
 
+Sold by : Eorlund, Whiterun
+
 ### [Daegon Follower](https://www.nexusmods.com/skyrimspecialedition/mods/78745)
 
 You need blood potion in inventory to craft the Bloodcursed bolts
@@ -304,12 +315,16 @@ Rebalanced to elven strengh, removed hair and staff, renamed parts
 Worn : Sybille Stentor (Default variant)
        Meridia (White Variant)
 	
+Sold by : Bits and Pieces, Solitude
+
 ### [COCO Witchiness](https://www.patreon.com/Rektas)
 Clothing
 
 Perk : Journeyman smithing
 
 Black variant worn by witches rarely
+
+Sold by : Farengar, Whiterun
 	
 ### [COCO Shadow Assassin](https://www.patreon.com/Rektas)
 Light armor
@@ -317,6 +332,8 @@ Light armor
 Perk : Journeyman Smithing + Quest 'Sanctuary'
 
 Nerfed values
+
+Sold by : Lod, Falkreath
 	
 ### [Loot & degradation](https://www.nexusmods.com/skyrimspecialedition/mods/21744)
 
@@ -363,3 +380,15 @@ Distributed as random loot
 ### [Satisfactory Facial Piercings](https://www.nexusmods.com/skyrimspecialedition/mods/76879)
 
 Perk : Journeyman smithing
+
+### [Vindicator Armor](https://www.nexusmods.com/skyrimspecialedition/mods/124613)
+
+Book to craft is located in Castle Dour, on the left when entering
+
+Sold by : Beirand, Solitude
+
+### [Dawnguard Bikini armor](https://www.nexusmods.com/skyrimspecialedition/mods/115536?tab=description)
+
+Craftable after joining the Dawnguard
+
+Sold by : Gunmar, Dawnguard Fort

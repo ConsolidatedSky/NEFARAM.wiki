@@ -38,7 +38,7 @@
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
-[Deviously Enchanted Chests SE 3.214.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
+[Deviously Enchanted Chests SE 3.214.7z](https://www.loverslab.com/topic/37384-deviously-enchanted-chests/page/26/#comment-4440072)
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
@@ -77,8 +77,6 @@
 
 [Practical Defeat v0.4.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
 
-[PD_Voicepack_0.3.1.7z](https://www.loverslab.com/files/file/27944-practical-defeat-023-voicepack/)
-
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
@@ -115,11 +113,11 @@
 
 [SLAL_Billyy_Animations v7.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
-[SL Nights-2.4.4.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SL Nights-2.4.5.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.6.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.7.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [2024_07_22_The Trappings of Fate v2.0.3 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

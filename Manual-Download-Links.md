@@ -111,7 +111,7 @@
 
 [Simple Slavery Plus Plus 6.3.21 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
-[SLAL_Billyy_Animations v7.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
+[SLAL_Billyy_Animations v8.2 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2023-8-1/)
 
 [SL Nights-2.4.5.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 

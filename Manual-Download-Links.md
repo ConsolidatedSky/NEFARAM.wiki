@@ -48,6 +48,8 @@
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
 
+[Heels Sound 1.5 SSE.7z](https://www.loverslab.com/files/file/1795-heels-sound/)
+
 [Hel Rising v1.10SE.7z](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/)
 
 [Hydra_Slavegirls_SSE_v1.0.7z](https://www.loverslab.com/files/file/9414-slave-girls-by-hydragorgon-se/)

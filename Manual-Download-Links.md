@@ -69,6 +69,8 @@
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
 
+[More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
+
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
 [ParadiseHallsEnhanced(PAHE)SSE_8.1.6_Fomod.7z](https://www.loverslab.com/files/file/6305-paradise-halls-enhanced-pahe-special-edition-with-the-customary-addons/)

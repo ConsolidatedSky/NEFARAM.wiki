@@ -18,6 +18,8 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
+[Assorted Futanari Texture Patches - BnP TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
+
 [BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
 
 [Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)
@@ -66,6 +68,8 @@
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
+
+[More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 

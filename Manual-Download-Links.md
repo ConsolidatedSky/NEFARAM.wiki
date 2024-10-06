@@ -63,7 +63,7 @@
 
 [Licenses - Voices 1.13.zip](https://www.loverslab.com/files/file/31635-licenses-player-oppression-voices/)
 
-[Laura's Bondage Shop v3.51 SSE version - by Kitty Kisara.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-31-dec-2022-v341/)
+[Laura's Bondage Shop v3.52 SSE version - by Allen Harris.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-18-sept-2024-v352/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 

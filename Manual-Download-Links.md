@@ -124,7 +124,7 @@
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
-[TroublesofHeroineSE2.8.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
+[TroublesofHeroineSAE2.8.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 
 [TRX - Futanari Addon124.7z](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 

@@ -42,7 +42,7 @@
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
-[Deviously Vanilla Voicepack](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
+[Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
 [Diary Of Mine 5.5.0_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
 

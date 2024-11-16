@@ -74,7 +74,7 @@
 
 [PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
 
-[Practical Defeat v0.4.5.7z](https://www.loverslab.com/files/file/27489-beta-practical-defeat/)
+[Practical Defeat v0.4.7.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
 
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
@@ -92,7 +92,7 @@
 
 [Sexlab Approach Redux](https://www.loverslab.com/files/file/26994-sexlab-approach-redux/)
 
-[Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
+[Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
 
@@ -100,7 +100,7 @@
 
 [SexLabFrameworkSE_v163.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v164c-010722/)
 
-[Sexlab Cum Overlays Extended v0.0.16.7z](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
+[Sexlab Cum Overlays Extended v0.0.16.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
 
 [Sexlab Confabulation SE V1.7.4.zip](https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/)
 

@@ -12,6 +12,8 @@
 
 # Loverslab
 
+[Adversity Framework v0.5.1](https://www.loverslab.com/topic/240527-ponzi-dump/page/2/#findComment-6866547)
+
 [1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
 [Acheron Extension Library 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)

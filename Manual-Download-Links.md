@@ -34,6 +34,8 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
+[Dealer's Choice v0.4.1.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
+
 [Devious Devices NG v0.3.7.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)

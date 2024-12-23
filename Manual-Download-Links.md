@@ -40,6 +40,8 @@
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
+[Devious Followers Redux v0.4.5.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
+
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
 [Deviously Enchanted Chests SE 3.214.7z](https://www.loverslab.com/topic/37384-deviously-enchanted-chests/page/26/#comment-4440072)

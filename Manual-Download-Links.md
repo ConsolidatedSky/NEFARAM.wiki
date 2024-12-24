@@ -66,7 +66,7 @@
 
 [Inventory Interface Information Injector (I4) - Devious Devices Patch 7](https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/)
 
-[Laura's Bondage Shop v3.52 SSE version - by Allen Harris.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-18-sept-2024-v352/)
+[Laura's Bondage Shop v3.53 SE.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-24-dec-2024-v353-lese/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 

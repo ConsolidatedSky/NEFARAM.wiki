@@ -20,6 +20,10 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
+[AnimalResearch v0.36 SE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+
+[AnimalResearch v0.36 SE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+
 [Assorted Futanari Texture Patches - BnP TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 
 [BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)

@@ -60,6 +60,10 @@
 
 [DynamicDialogueReplacer v0.3.1.7z](https://www.loverslab.com/applications/core/interface/file/attachment.php?id=2226866&key=90e439d77e845f012f401d7aa63a28f6)
 
+[FlufyFox_SLAL_SE_Human 3.3.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
+
+[FlufyFox_SLAL_SE_C 3.4.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
+
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)

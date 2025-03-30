@@ -28,6 +28,8 @@
 
 [BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
 
+[Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
+
 [Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)
 
 [DW_NGv1.3.4.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/)

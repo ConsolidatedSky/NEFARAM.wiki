@@ -4,7 +4,7 @@
 
 [[Dint999] HairPack02 SSE 1.11 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
 
-[[Dint999] BDOR Hairs SSE 0.15.7z](https://drive.google.com/file/d/1vWIbrO7nHgW27HbjXBxMjuM3sJDitAF9)
+[[Dint999] BDOR Hairs SSE 0.17.7z](https://drive.google.com/file/d/1tpY3bDs-LR6rptf8oPUfraKs1CkxJJB3)
 
 [High_Poly_Head_v1.4_(SE).zip](https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq)
 
@@ -26,7 +26,7 @@
 
 [Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)
 
-[DW 2022-03-03.7z](https://www.loverslab.com/files/file/5123-dripping-when-aroused-se/)
+[DW_NGv1.3.4.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/)
 
 [Damsels in Distress - SE (0) - Follower Collection ESL v2.3.7z](https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/)
 
@@ -36,7 +36,7 @@
 
 [Dealer's Choice v0.4.1.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
 
-[Devious Devices NG v0.3.7.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+[Devious Devices NG 0.4.0.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
@@ -101,6 +101,8 @@
 [Sexlab Approach Redux](https://www.loverslab.com/files/file/26994-sexlab-approach-redux/)
 
 [Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
+
+[Sexlab Aroused NG_pah_fix.zip](https://www.loverslab.com/topic/240527-ponzi-dump/page/5/#findComment-6929897)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
 

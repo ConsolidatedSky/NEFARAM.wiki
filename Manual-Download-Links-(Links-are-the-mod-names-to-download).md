@@ -148,7 +148,7 @@
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 
-[YameteKudasai - 2.1.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.2.1.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 
 # Mega
 

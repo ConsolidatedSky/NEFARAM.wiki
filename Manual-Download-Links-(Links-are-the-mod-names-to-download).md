@@ -128,9 +128,9 @@
 
 [SubmissiveLolaResubmission 2.1.7.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
-[2024_07_22_The Trappings of Fate v2.0.3 (BETA).7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_10_18_The Trappings of Fate v2.0.5 (BETA).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
-[2024_07_22_The Trappings of Fate v2.0.3 Voiced.zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2024_10_18_TTOF 2.0.5 Voice (All Characters - xVASynth).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 

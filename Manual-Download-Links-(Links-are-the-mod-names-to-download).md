@@ -22,7 +22,7 @@
 
 [AnimalResearch v0.36 SE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
 
-[AnimalResearch v0.36 SE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+[AnimalResearch v0.36 voices.7z](https://www.loverslab.com/files/file/36360-animal-research-the-insatiable-scholar-hiqh-quality-voice-pack/)
 
 [Assorted Futanari Texture Patches - BnP TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 

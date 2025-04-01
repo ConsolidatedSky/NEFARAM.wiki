@@ -140,7 +140,7 @@
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.7.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.13.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [2024_10_18_The Trappings of Fate v2.0.5 (BETA).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

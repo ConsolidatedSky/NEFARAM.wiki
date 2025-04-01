@@ -106,6 +106,8 @@
 
 [SLAL](https://www.loverslab.com/files/file/23737-sexlab-animation-loader/)
 
+[SlaveTatsNG-0.6.11.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
+
 [SLHH Expansion.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
 [SLSFFameComments v3.65 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)

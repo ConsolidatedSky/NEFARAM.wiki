@@ -142,7 +142,7 @@
 
 [SubmissiveLolaResubmission 2.1.13.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
-[2024_10_18_The Trappings of Fate v2.0.5 (BETA).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[The Trappings of Fate 2.1.2.zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [2024_10_18_TTOF 2.0.5 Voice (All Characters - xVASynth).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

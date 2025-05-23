@@ -136,7 +136,7 @@
 
 [SLAL_Billyy_Animations v8.8 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-4-1/)
 
-[SL Nights-2.4.5.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SLNights-2.5.1.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 

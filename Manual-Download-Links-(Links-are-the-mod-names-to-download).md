@@ -24,6 +24,8 @@
 
 [Assorted Futanari Texture Patches - BnP TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 
+[Assorted Futanari Texture Patches - Diamond TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
+
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
 [BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)

@@ -355,6 +355,10 @@ Can craft some after finishing the 'Olava's Niece' quest from Diary of Mine
 
 Perk : Lore Breaker Smithing
 
+### [Cosplay Pack Casual, Basic, Gala](https://www.nexusmods.com/skyrimspecialedition/mods/158515?tab=description)
+
+On starting room mannequin
+
 ### [KSO Mage Robes](https://www.nexusmods.com/skyrimspecialedition/mods/91460)
 
 Perk : Basic Smithing + Mage Guild quest 'First Lessons'
@@ -392,3 +396,12 @@ Sold by : Beirand, Solitude
 Craftable after joining the Dawnguard
 
 Sold by : Gunmar, Dawnguard Fort
+
+### [Ashtoreth Spartacus Slave](https://www.nexusmods.com/skyrimspecialedition/mods/121673)
+
+Made Clothing type
+
+Worn by Hydra NPCs
+
+Crafatble at Tanning rack
+		

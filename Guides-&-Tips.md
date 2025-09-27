@@ -38,7 +38,7 @@ You can set CPU affinity for the game, which improves performance a bit, by clic
 
 ![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd) .
 
-# Vicn quest mods requirements
+# Vicn mods quest requirements
 
 DAC0DA : Horn of Jurgen Windcaller
 

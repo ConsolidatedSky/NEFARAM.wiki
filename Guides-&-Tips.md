@@ -38,6 +38,17 @@ You can set CPU affinity for the game, which improves performance a bit, by clic
 
 ![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd) .
 
+# Vicn quest mods requirements
+
+DAC0DA : Horn of Jurgen Windcaller
+
+VIGILANT: House of Horrors + DAC0DA
+
+Glenmoril : Vigilant Act 4 + Discerning the Transmundane
+
+Unslaad : Dragonslayer + Vigilant Act 4
+
+
 # Resources
 Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 
 ![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/Keyboard%20NEF14.png)

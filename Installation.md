@@ -37,14 +37,11 @@ Lots of new quests, places and people to meet !
 
 Inspired by the now defunct modlist Dungeons & Deviousness, but slightly less devious (or at least in a different way ;) )
 
-Based on [Animonculory Visual Overhaul Version 1.3](https://github.com/The-Animonculory/Animonculory-Visual-Overhaul#readme). 
-
 # Main Mods you should know about
 
 Full modlist : [Click Here](https://loadorderlibrary.com/lists/nefaram) (may be outdated)
 
 ### Visuals
-Based on [Animonculary Visual Overhaul 1.3](https://github.com/The-Animonculory/Animonculory-Visual-Overhaul/blob/main/Readme.md) (very gorgeous yet performance friendly) modified.
 This modlist uses [Seasons of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861) and a bunch of complimentary mods that will truly change the atmosphere in game. Each season last 30 days, so you will be able to experience them all in your playthrough.
 
 ### Combat

@@ -36,8 +36,6 @@
 
 [CrosshairRefEventsFix_v0.0.1.7z](https://www.loverslab.com/files/file/25378-crosshairrefevents-script-hang-fix/)
 
-[DW_NGv1.3.4.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/)
-
 [Damsels in Distress - SE (0) - Follower Collection ESL v2.3.7z](https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/)
 
 [Damsels in Distress - SE (1) - Spoils of War v2.3 ESL KS Hairs.7z](https://www.loverslab.com/files/file/20227-damsels-in-distress-se-1-spoils-of-war/)
@@ -58,7 +56,7 @@
 
 [Diary Of Mine 7.7.3_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
 
-[DW-NG v2.0.5.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
+[DW-NG v2.0.6.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
 [FlufyFox_SLAL_SE_Human 3.3.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
 

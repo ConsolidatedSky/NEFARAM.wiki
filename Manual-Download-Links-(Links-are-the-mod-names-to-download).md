@@ -50,7 +50,7 @@
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
-[Deviously Enchanted Chests SE 3.219.7z](https://www.loverslab.com/topic/37384-deviously-enchanted-chests/page/26/#comment-4440072)
+[Deviously Enchanted Chests SE 3.219.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 

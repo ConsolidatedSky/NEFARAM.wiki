@@ -106,7 +106,7 @@
 
 [SlaveTatsSE-1.3.9.7z](https://www.loverslab.com/files/file/619-slavetats/?do=download)
 
-[SlaveTatsNG-0.7.3.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
+[SlaveTatsNG-0.7.6.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
 
 [SLHH Expansion.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 

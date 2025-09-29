@@ -32,8 +32,6 @@
 
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
-[Better Heel Sound Fx](https://www.loverslab.com/files/file/21344-better-heels-sound-fx/)
-
 [CrosshairRefEventsFix_v0.0.1.7z](https://www.loverslab.com/files/file/25378-crosshairrefevents-script-hang-fix/)
 
 [Damsels in Distress - SE (0) - Follower Collection ESL v2.3.7z](https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/)

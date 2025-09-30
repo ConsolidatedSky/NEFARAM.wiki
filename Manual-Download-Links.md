@@ -20,8 +20,6 @@
 
 [Animal Research 046 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
 
-[AnimalResearch v0.36 voices.7z](https://www.loverslab.com/files/file/36360-animal-research-the-insatiable-scholar-hiqh-quality-voice-pack/)
-
 [Animal Research High poly.rar](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download)
 
 [Animal ResearchReplacers.zip](https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/)

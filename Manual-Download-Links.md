@@ -1,8 +1,10 @@
 # Google Drive
 
-[[Dint999] HairPack02 SSE 1.11 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
+[[Caenarvon] Cosplay Pack Casual.zip](https://drive.google.com/file/d/1nDRldrdqvLppEiUvNworrLMJ_CFdkDZm)
 
-[[Dint999] BDOR Hairs SSE 0.17.7z](https://drive.google.com/file/d/1tpY3bDs-LR6rptf8oPUfraKs1CkxJJB3)
+[[Caenarvon] Pharaoh Slave.zip](https://drive.google.com/file/d/1vy69Mh_AYlXnU2pXwYKpZYfRE2NRNKc1)
+
+[[Dint999] HairPack02 SSE 1.11 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
 
 [High_Poly_Head_v1.4_(SE).zip](https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq)
 

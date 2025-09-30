@@ -22,6 +22,8 @@
 
 [Animal Research High poly.rar](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download)
 
+[Animal ResearchReplacers.zip](https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/)
+
 [Assorted Futanari Texture Patches - BnP TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 
 [Assorted Futanari Texture Patches - Diamond TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)

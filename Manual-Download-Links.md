@@ -150,6 +150,10 @@
 
 [YameteKudasai - 2.1.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 
+# Mediafire
+
+[TAWOBA REMASTERED 6.1 CBBE SE.7z](https://www.mediafire.com/file/vglmfgdbaubm2ti/TAWOBA+REMASTERED+6.1+CBBE+SE.7z/file)
+
 # Mega
 
 [Devious Devices [SE][AE][VR] 5.2.7z](https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU)

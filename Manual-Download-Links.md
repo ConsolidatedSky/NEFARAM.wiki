@@ -1,7 +1,5 @@
 # Google Drive
 
-[[Caenarvon] Cosplay Pack Casual.zip](https://drive.google.com/file/d/1nDRldrdqvLppEiUvNworrLMJ_CFdkDZm)
-
 [[Caenarvon] Pharaoh Slave.zip](https://drive.google.com/file/d/1vy69Mh_AYlXnU2pXwYKpZYfRE2NRNKc1)
 
 [[Dint999] HairPack02 SSE 1.11 (base).7z](https://drive.google.com/file/d/1Ts0sQz3hDxhCeS_LUnXJQFuws_qbw9YQ/view)
@@ -13,8 +11,6 @@
 # Loverslab
 
 [1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
-
-[Acheron Extension Library 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
@@ -148,7 +144,7 @@
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 
-[YameteKudasai - 2.1.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.2.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 
 # Mediafire
 

@@ -48,7 +48,7 @@
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 7.7.3_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
+[Diary Of Mine 7.9.5_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
 
 [DW-NG v2.0.6.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
@@ -144,7 +144,7 @@
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 
-[YameteKudasai - 2.2.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.2.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 
 # Mediafire
 

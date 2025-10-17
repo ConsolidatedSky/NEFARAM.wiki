@@ -19,7 +19,7 @@ Travel to the Windpeak Inn in Dawnstar and ask the innkeeper if he heard anythin
 ## [Dark Destiny](https://www.nexusmods.com/skyrimspecialedition/mods/84998)
 Simply enter Pinemoon Cave.
 ## [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381)
-Talk to Belethor﻿ at Belethor's General Goods﻿ when you're level 20﻿.
+Get to level 20 and complete "Chasing Echoes" (Dawnguard quest) and talk to Belethor﻿.
 ## [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061)
 Complete "Destroy the Dark Brotherhood!" and speak to Commander Maro.
 

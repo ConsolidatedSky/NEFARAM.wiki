@@ -36,7 +36,7 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
-[Devious Devices NG 0.4.1.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+[Devious Devices NG 0.4.2.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
@@ -48,7 +48,7 @@
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 7.9.5_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
+[Diary Of Mine 7.10.9_SE_fomod.zip](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
 
 [DW-NG v2.0.6.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
@@ -75,8 +75,6 @@
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
-
-[ParadiseHallsEnhanced(PAHE)SSE_8.1.6_Fomod.7z](https://www.loverslab.com/files/file/6305-paradise-halls-enhanced-pahe-special-edition-with-the-customary-addons/)
 
 [PAH_AndYouGetASlave_0.63b_SSE.7z](https://www.loverslab.com/files/file/4318-pah-and-you-get-a-slave-lese/)
 
@@ -132,7 +130,7 @@
 
 [SubmissiveLolaResubmission 2.1.13.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
 
-[2025_05_13_The Trappings of Fate v2.1.2.zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2025_05_13_The Trappings of Fate v2.2.2.zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [2024_10_18_TTOF 2.0.5 Voice (All Characters - xVASynth).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

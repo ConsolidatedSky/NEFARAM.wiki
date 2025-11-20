@@ -22,7 +22,8 @@ Simply enter Pinemoon Cave.
 Get to level 20 and complete "Chasing Echoes" (Dawnguard quest) and talk to Belethor﻿.
 ## [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061)
 Complete "Destroy the Dark Brotherhood!" and speak to Commander Maro.
-
+## [Sleepwalking Into A Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047)
+Speak with Ralforn in green-tip cabin, a new location north-east of Ivarstead, who will ask you for help to find his wife, Gretska.
 
 # Vicn quest mods
 As these quests give very OP gear, the requirements are a bit more restrictive in NEFARAM than by default.

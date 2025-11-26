@@ -50,7 +50,7 @@
 
 [Diary Of Mine 7.10.9_SE_fomod.zip](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
 
-[DW-NG v2.0.6.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
+[DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
 [FlufyFox_SLAL_SE_Human 3.3.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
 

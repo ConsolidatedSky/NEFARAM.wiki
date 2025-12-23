@@ -42,13 +42,13 @@
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
-[Deviously Enchanted Chests SE 3.219.7z](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
+[Deviously Enchanted Chests V3.220 SE/LE(https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
 
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 7.10.9_SE_fomod.zip](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls-wip/)
+[Diary Of Mine 7.11.7_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
 
 [DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
@@ -122,9 +122,9 @@
 
 [Sink of Scrubbing - SexLab Integration v1_1_0.zip](https://www.loverslab.com/files/file/33962-sink-of-scrubbing-sexlab-integration/?do=download)
 
-[SLAL_Billyy_Animations v9.2 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-4-1/)
+[SLAL_Billyy_Animations v9.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
 
-[SLNights-2.5.1.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SexLab Nightlife 2.7.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 

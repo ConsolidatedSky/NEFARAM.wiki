@@ -98,6 +98,8 @@
 
 [SlaveTatsNG-0.7.6.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
 
+[Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
+
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
 [SLSFFameComments v3.65 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)

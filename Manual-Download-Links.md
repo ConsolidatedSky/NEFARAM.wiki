@@ -10,7 +10,7 @@
 
 # Loverslab
 
-[1537070476_AnubSLAL022023SSELLver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
+[1537070476_AnubSLAL022023SSELLver.rar](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 

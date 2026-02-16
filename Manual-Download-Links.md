@@ -10,7 +10,7 @@
 
 # Loverslab
 
-[1537070476_AnubSLAL022023SSELLver.rar](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
+[1537070476_AnubSLAL022023SSELLver.rar](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn-sse-072025-slal-slsb/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
@@ -124,7 +124,7 @@
 
 [Sink of Scrubbing - SexLab Integration v1_1_0.zip](https://www.loverslab.com/files/file/33962-sink-of-scrubbing-sexlab-integration/?do=download)
 
-[SLAL_Billyy_Animations v9.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
+[SLAL_Billyy_Animations v9.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
 
 [SexLab Nightlife 2.7.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
 

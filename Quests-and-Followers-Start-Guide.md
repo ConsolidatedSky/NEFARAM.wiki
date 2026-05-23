@@ -18,8 +18,8 @@ Talk to the innkeeper of the Winking Skeever in Solitude, and ask if he knows ab
 Travel to the Windpeak Inn in Dawnstar and ask the innkeeper if he heard anything interestingly of late.
 ## [Dark Destiny](https://www.nexusmods.com/skyrimspecialedition/mods/84998)
 Simply enter Pinemoon Cave.
-## [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381)
-Get to level 20 and complete "Chasing Echoes" (Dawnguard quest) and talk to Belethor﻿.
+## [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911)
+You must know at least 1 word of Slow Time and 1 word of Fire Breath, and buy the Snow Elf Mirror (Labyrinthian Passages) from Belethor’s General Goods.
 ## [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061)
 Complete "Destroy the Dark Brotherhood!" and speak to Commander Maro.
 ## [Sleepwalking Into A Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047)

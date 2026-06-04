@@ -87,10 +87,10 @@ Once you have completed pre-installation, download the [latest version of Wabbaj
 Downloading and installing NEFARAM can take a while depending on your internet connection and computer.
 
 1. Open [Wabbajack](https://www.wabbajack.org/), login to Nexus using the gear on the bottom left.
-2. Click 'Browse lists', tick 'NSFSW', search for NEFARAM, and click on 'Download & Install'.
+2. Click 'Browse lists', tick 'NSFW', search for NEFARAM, and click on 'Download & Install'.
 3. Set the installation folder to be somewhere like `C:\Games\NEFARAM`. **Do not install it to your desktop or downloads folder.**
 4. The download location does not need to be on a SSD but it makes installing a bit faster.
-5. Press the install button to begin.
+5. Press 'Install' to begin.
 6. Some mods from Loverslab will have to be manually downloaded. **Make sure you download them manually beforehand to minimize issues, using [this list](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links).** In the wabbajack UI if you missed some, look on the top of windows that appear to know which files to download.
 7. If you have Nexus Premium you can just let it process, if you're not then you need to get clicking !
 8. If the installation is successful, jump for joy and move onto [Final Steps](#final-steps). If the installation is unsuccessful, follow what is below.

@@ -24,6 +24,11 @@ You must know at least 1 word of Slow Time and 1 word of Fire Breath, and buy th
 Complete "Destroy the Dark Brotherhood!" and speak to Commander Maro.
 ## [Sleepwalking Into A Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047)
 Speak with Ralforn in green-tip cabin, a new location north-east of Ivarstead, who will ask you for help to find his wife, Gretska.
+## [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603?tab=description)
+Two ways to enter the world:
+- In the START NEFARAM MCM, Choose a Chanterelle location.
+- Visit the Travel Agency, north of Helgen.
+
 
 # Vicn quest mods
 As these quests give very OP gear, the requirements are a bit more restrictive in NEFARAM than by default.
@@ -70,6 +75,8 @@ Located in Markarth, Silverblood Inn.
 Go to Peak's Shade Tower and find Gore.
 ## [Misty Skye](https://www.nexusmods.com/skyrimspecialedition/mods/16374)
 Approach the Drunken Huntsman in Whiterun.
+## [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669)
+The adventure begins by looting the message in a bottle at White River Watch.
 
 
 

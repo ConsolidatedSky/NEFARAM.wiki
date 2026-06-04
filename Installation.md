@@ -43,17 +43,26 @@ Inspired by the now defunct modlist Dungeons & Deviousness, but slightly less de
 It is recommended to have Nexus Premium, or you will have to do a lot of clicking ! If you are updating the modlist, you can safely skip to the [updating section](#updating).
 
 ## Requirements
-Latest Version of Skyrim Anniversary Edition WITH all the paid Creation Club content : **>>>> [THIS](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/) <<<<**
+Latest version of Skyrim Anniversary Edition WITH all the paid Creation Club content : **>>>> [THIS](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/) <<<<**
 
-Recommended for 1080p/60fps:
+Minimum for 1080p/60fps:
 
     i7 9700k or AMD 3600x
-    16GB DDR4 Ram + 40GB Pagefile
+    16GB Ram + 40GB Pagefile
     SSD
     RTX 2060 (8GB vram minimum is advised!)
 
 
-Size : 190 GB ( and another 160 for the downloads). **Put the modlist on an SSD please.**
+Recommended for 1440p/80fps:
+
+    AMD 7600x
+    32GB Ram + 40GB Pagefile
+    SSD (NVMe)
+    RTX 4070 (12GB vram)
+
+[How to set pagefile](https://mcci.com/support/guides/how-to-change-the-windows-pagefile-size/)
+
+Size : 220 GB ( and another 200 for the downloads). **Put the modlist on an SSD please.**
 
 Made for keyboard playing, but some people in the discord server play with controllers with no problems.
 
@@ -62,10 +71,10 @@ Made for keyboard playing, but some people in the discord server play with contr
 Prior to installing NEFARAM, please complete the following steps.
 
 1. Install [Visual C++ x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) & [.Net Runtime v5 desktop x64](https://dotnet.microsoft.com/download/dotnet/5.0/runtime).
-2. Verify local file of your Skyrim installation. **Make sure it is set to english language**
+2. Verify local file of your Skyrim installation. **Make sure it is set to english language**.
 3. Start the game once and let it do the graphics check. Do not worry about the settings as it will be replaced during installation. Press Play.
 4. The game will download the creations. If you tab out the downloads will pause.
-5. You also need to have a [LoversLab](https://www.loverslab.com/) account
+5. You also need to have a [LoversLab](https://www.loverslab.com/) account.
 
 ## Installing Wabbajack
 
@@ -77,10 +86,10 @@ Downloading and installing NEFARAM can take a while depending on your internet c
 
 1. Open [Wabbajack](https://www.wabbajack.org/), login to Nexus using the gear on the bottom left.
 2. Click 'Browse lists', tick 'NSFSW', search for NEFARAM, and click on 'Download & Install'.
-3. Set the installation folder to be somewhere like C:\Games\NEFARAM. **Do not install it to your desktop or downloads folder.**
-4. The download location does not need to be on a SSD but it makes installing a bit faster
+3. Set the installation folder to be somewhere like `C:\Games\NEFARAM`. **Do not install it to your desktop or downloads folder.**
+4. The download location does not need to be on a SSD but it makes installing a bit faster.
 5. Press the install button to begin.
-6. Some mods from Loverslab will have to be manually downloaded. **Make sure you download them manually beforehand to minimize issues, using [this list](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links).** In the wabbajack UI if you missed some, look on the top of windows that appear to know which files to download
+6. Some mods from Loverslab will have to be manually downloaded. **Make sure you download them manually beforehand to minimize issues, using [this list](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links).** In the wabbajack UI if you missed some, look on the top of windows that appear to know which files to download.
 7. If you have Nexus Premium you can just let it process, if you're not then you need to get clicking !
 8. If the installation is successful, jump for joy and move onto [Final Steps](#final-steps). If the installation is unsuccessful, follow what is below.
 
@@ -107,7 +116,7 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 
 
 # Final Steps
-1. Open ModOrganizer.exe in the main folder of the modlist
+1. Open ModOrganizer.exe in the main folder of the modlist.
 2. You can enable or disable optional settings in the *OPTIONAL MODS* category in the left pane.
 3. Click on 'Play NEFARAM' on the top right when you're ready !
 4. And finally load the savegame called 'NEFARAM_Start_(Version)'. Press Enter when you're in the game, after that instructions will be on screen.
@@ -123,7 +132,6 @@ Before updating, please check the changelog and **back up your saves. You may ne
 Updating is like installing the list. Simply make sure your paths are the same and tick the `overwrite existing modlist` button. **Note**: Any mods you have added will be deleted when updating unless you add [NoDelete] in front of your custom mods' names.
 
 # Credits
-The Animonculary Team for AVO 1.3 which this modlist is built upon
 
 All the mod authors whose mods are included here that put a lot of work into them
 

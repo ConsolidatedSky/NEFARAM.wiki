@@ -8,6 +8,8 @@ I recommend playing as the dragonborn in the NEFARAM START MCM, because a lot of
 
 You can modify your body type with [OBody](https://www.nexusmods.com/skyrimspecialedition/mods/51084) (Press F10). Or others people's bodies man or woman if you aim at them with your crosshair.
 
+The is a book in the starting room that when read, can give you some objectives for your game. ([Why I Came to Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/167166))
+
 Press G for the Survival Wheel, with tons of useful actions to do. The 'Status' one especially.
 
 In the Sexlab MCM you can set the sexual orientation of your character.
@@ -16,9 +18,11 @@ All debug spells are located in your [Powers Keyring](https://www.nexusmods.com/
 
 The [Notification Log](https://www.nexusmods.com/skyrimspecialedition/mods/27707) MCM is very useful to read what you might've missed ingame.
 
-You can hide quests you dont want to do with [Hide your quests](https://www.nexusmods.com/skyrimspecialedition/mods/50125).
+You can hide quests you dont want to do with [Hide Those Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/76361).
 
 Press Shift while interacting with stuff to access more options.
+
+If you crash, find the logs in MO@ by pressing the wrench icon on top, then "Crash Log Viewer"
 
 To play a Futa character, you need to go into T.N.G. MCM and configure it as you want.
 
@@ -32,21 +36,9 @@ Save often but not too much : **avoid saving during combat or just before you lo
 
 To change the position of your weapons (like if you want your sword on your back or dagger on the hip), press Shift+Backspace.
 
-You can change ENB with the included [ENB Organizer](https://www.nexusmods.com/skyrim/mods/67077/).
+You can change ENB with the included [ENB Manager](https://www.nexusmods.com/skyrimspecialedition/mods/4143/).
 
-You can set CPU affinity for the game, which improves performance a bit, by clicking here in MO2 : 
 
-![Screenshot 2023-09-27 183147](https://github.com/ConsolidatedSky/NEFARAM/assets/105382676/2d620d40-fd03-4e86-9dfa-dd766a21f9bd) .
-
-# Vicn mods quest requirements
-
-DAC0DA : Horn of Jurgen Windcaller
-
-VIGILANT: House of Horrors + DAC0DA
-
-Glenmoril : Vigilant Act 4 + Discerning the Transmundane
-
-Unslaad : Dragonslayer + Vigilant Act 4
 
 
 # Resources

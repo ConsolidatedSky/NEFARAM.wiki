@@ -40,7 +40,7 @@ Inspired by the now defunct modlist Dungeons & Deviousness, but slightly less de
 
 # Installation
 
-It is recommended to have have Nexus Premium, or you will have to do a lot of clicking ! If you are updating the modlist, you can safely skip to the [updating section](#updating).
+It is recommended to have Nexus Premium, or you will have to do a lot of clicking ! If you are updating the modlist, you can safely skip to the [updating section](#updating).
 
 ## Requirements
 Latest Version of Skyrim Anniversary Edition WITH all the paid Creation Club content : **>>>> [THIS](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/) <<<<**

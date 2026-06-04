@@ -43,7 +43,7 @@ You can change ENB with the included [ENB Manager](https://www.nexusmods.com/sky
 
 # Resources
 Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 
-![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/Keyboard%20NEF14.png)
+![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/KeyboardNEF17.png)
 
 HUD layout information :
 ![alt text](https://github.com/ConsolidatedSky/NEFARAM/blob/main/hudinfo.png)

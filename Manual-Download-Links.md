@@ -14,7 +14,7 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
-[Animal Research 053 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+[Animal Research 055 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
 
 [Animal ResearchReplacers.zip](https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/)
 
@@ -22,11 +22,15 @@
 
 [Assorted Futanari Texture Patches - Diamond TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 
+[Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
+
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
-[BakaFactory SLAL Animation 6.50.7z](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
+[BaboDialogue 6.0.0.2 stability patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
 
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
+
+[CreatureFrameworkV4_0.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [CrosshairRefEventsFix_v0.0.1.7z](https://www.loverslab.com/files/file/25378-crosshairrefevents-script-hang-fix/)
 
@@ -36,27 +40,31 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
+[Devious Curses_0.8.5.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
+
 [Devious Devices NG 0.4.2.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
 
-[Deviously Enchanted Chests V3.220 SE/LE](https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/)
-
 [Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 7.11.7_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
+[Diary Of Mine 7.12.12_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
 
 [DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
+
+[FameCommentsReloadedSE1.2.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-reloaded/?do=download)
 
 [FlufyFox_SLAL_SE_Human 3.6.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
 
 [FlufyFox_SLAL_SE_C 3.5.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
 
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
+
+[GSPoses SE 20 03.7z](https://www.loverslab.com/files/file/8148-gsposes-slal/?do=download)
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)
 
@@ -68,9 +76,13 @@
 
 [Laura's Bondage Shop v3.55 SE.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-24-dec-2024-v353-lese/)
 
+[LewdMarks v2.02 all-in-one.7z](https://www.loverslab.com/files/file/9655-lewdmarks/?do=download)
+
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
+
+[MoreNastyCrittersSE&AE_v16_1F.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 
@@ -96,13 +108,11 @@
 
 [SlaveTatsSE-1.3.9.7z](https://www.loverslab.com/files/file/619-slavetats/?do=download)
 
-[SlaveTatsNG-0.7.6.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
-
-[Sexlab Aroused NG v0.2.2.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/)
+[SlaveTatsNG-0.8.1.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)
 
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSFFameComments v3.72 SE.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-se/)
+[SLSF Reloaded 3.4.1.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
 
 [Sexlab Cum Overlays Extended v0.1.0.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/?do=download)
 
@@ -110,7 +120,7 @@
 
 [SexLab-Separate-Orgasm 2022-08-02.7z](https://www.loverslab.com/files/file/5929-sexlab-separate-orgasm-se/)
 
-[SexLabFrameworkSE_v163.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v164c-010722/)
+[SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v164c-010722/)
 
 [Sexlab Confabulation SE V1.7.4.zip](https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/)
 
@@ -124,17 +134,13 @@
 
 [Sink of Scrubbing - SexLab Integration v1_1_0.zip](https://www.loverslab.com/files/file/33962-sink-of-scrubbing-sexlab-integration/?do=download)
 
-[SLAL_Billyy_Animations v9.9 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
-
-[SexLab Nightlife 2.7.0.zip](https://www.loverslab.com/files/file/25414-sexlab-nightlife/)
+[SLAL_Billyy_Animations v10.1 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.13.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+[SubmissiveLolaResubmission 2.1.21.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
 
-[2025_11_01_The Trappings of Fate v2.2.2.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
-
-[2024_10_18_TTOF 2.0.5 Voice (All Characters - xVASynth).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
+[2026_04_26_The Trappings of Fate v2.3.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
@@ -144,7 +150,7 @@
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 
-[YameteKudasai - 2.2.2.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.2.3.zip](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
 
 # Mediafire
 

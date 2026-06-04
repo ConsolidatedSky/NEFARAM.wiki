@@ -96,6 +96,8 @@
 
 [Practical Defeat Reanimated Voicepack.zip](https://www.loverslab.com/files/file/27944-practical-defeat-reanimated-047-voicepack/)
 
+[[Predator] SMP Head.7z](https://www.loverslab.com/files/file/37160-smp-head-hph-or-ube/)
+
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
@@ -144,6 +146,10 @@
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
+[SexLabSisterhoodofDibellaSE20260103.7z](https://www.loverslab.com/files/file/26037-the-sisterhood-of-dibella-se-january-2025/)
+
+[SisterhoodOfDibellaVoicePackSE20260103.7z](https://www.loverslab.com/files/file/26037-the-sisterhood-of-dibella-se-january-2025/)
+
 [TroublesofHeroineSAE3.0.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 
 [Valerica Lust of a Mother 1.24 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
@@ -159,10 +165,6 @@
 # Mega
 
 [Devious Devices [SE][AE][VR] 5.2.7z](https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU)
-
-[SexLab Dibella Sisterhood SE 2022-01-31.7z](https://mega.nz/file/1PAVmQgT#mULBwqQGTNg2wRlRJw7atUSFFOhhnTXBMqyu5_RDQA4)
-
-[SexLab Dibella Sisterhood Sisters SE 2022-01-31.7z](https://mega.nz/file/QTJR3aKZ#Wt05raOwN_G_aI8mAthQ4w3DmkJaNbdXxNKCpWbLuqM)
 
 [ZaZ Animation Pack+ CBBE HDT V.8.0+SEREV3.7z](https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg)
 

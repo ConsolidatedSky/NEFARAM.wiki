@@ -28,6 +28,7 @@ Speak with Ralforn in green-tip cabin, a new location north-east of Ivarstead, w
 Two ways to enter the world:
 - In the START NEFARAM MCM, Choose a Chanterelle location.
 - Visit the Travel Agency, north of Helgen.
+To start the quests, visit the various Quest Boards.
 
 
 # Vicn quest mods

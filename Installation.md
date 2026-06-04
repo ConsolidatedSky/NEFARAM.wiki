@@ -50,7 +50,7 @@ Minimum for 1080p/60fps:
     i7 9700k or AMD 3600x
     16GB Ram + 40GB Pagefile
     SSD
-    RTX 2060 (8GB vram minimum is advised!)
+    RTX 2060 (8GB vram minimum!)
 
 
 Recommended for 1440p/80fps:
@@ -59,6 +59,8 @@ Recommended for 1440p/80fps:
     32GB Ram + 40GB Pagefile
     SSD (NVMe)
     RTX 4070 (12GB vram)
+
+You can optionally enable DLSS, if your card supports it.
 
 [How to set pagefile](https://mcci.com/support/guides/how-to-change-the-windows-pagefile-size/)
 

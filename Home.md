@@ -11,6 +11,7 @@
 [Nexus Page](https://www.nexusmods.com/skyrimspecialedition/mods/71749)
 
 # Content
+  - [About](https://github.com/ConsolidatedSky/NEFARAM/wiki/About)
   - [Installation Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Installation)
   - [Manual Download Links](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links)
   - [Crafts](https://github.com/ConsolidatedSky/NEFARAM/wiki/Crafts)

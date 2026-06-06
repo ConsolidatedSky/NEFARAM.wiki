@@ -166,7 +166,7 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | Shadowfoot Sanctum | Riften | 7,500 | Vekel the Man |
 | Goldenhills Plantation | Whiterun Hold | 10,000 | Level 15, talk to innkeeper of Rorikstead or Whiterun |
 | Gallows Hall | Eastmarch Hold | 7,500 | Note at entrance |
-| Hendraheim | Reach Hold | 25,000 | Eydvina Shield-Hearth |
+| Hendraheim | Reach Hold | 25,000 | Defeat Eydvina Shield-Hearth (She's buffed!) |
 
 ## Mods
 

@@ -147,3 +147,4 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | White-Pine Lodge | Bruma | 10,000 | Steward *(after quest: Service Rewarded)* |
 | Bluesky Hall | Whiterun | Variable | Quintus |
 | Graystone Lodge | Windhelm | 800 | Note at entrance |
+| Helheim | Solitude | Free | Finish *Hel Rising* |

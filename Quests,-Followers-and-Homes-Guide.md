@@ -2,34 +2,21 @@ In this page, you'll find quick locations and tips to starts the quests added in
 
 **NOTE**: There are mods in NEFARAM that change vanilla quests but **not** how they start, they are not mentionned in this page.
 
-# Quest mods
-## [Sirenroot](https://www.nexusmods.com/skyrimspecialedition/mods/70917)
-Speak to Frissa Black-Briar at Elgrim's Elixirs in Riften.
-## [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565)
-Complete "Way of the Voice" and get to level 10. An imperial courier named Theodyn Bienne will track
-you down and deliver a message.
-## [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917)
-Go to the Pale Pass near Helgen.
-## [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)
-Get to level 20 and complete "The Mind of Madness". Once you've met these parameters, sleeping for 6 in-game hours or coming back later and reentering Solitude will begin a series of events setting you on the path to the Shivering Isles.
-## [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
-Talk to the innkeeper of the Winking Skeever in Solitude, and ask if he knows about some work for you. Alternatively you can find a new location along the coastline which also leads to starting the quest.
-## [Hel Rising](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/)
-Travel to the Windpeak Inn in Dawnstar and ask the innkeeper if he heard anything interestingly of late.
-## [Dark Destiny](https://www.nexusmods.com/skyrimspecialedition/mods/84998)
-Simply enter Pinemoon Cave.
-## [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911)
-You must know at least 1 word of Slow Time and 1 word of Fire Breath, and buy the Snow Elf Mirror (Labyrinthian Passages) from Belethor’s General Goods.
-## [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061)
-Complete "Destroy the Dark Brotherhood!" and speak to Commander Maro.
-## [Sleepwalking Into A Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047)
-Speak with Ralforn in green-tip cabin, a new location north-east of Ivarstead, who will ask you for help to find his wife, Gretska.
-## [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603?tab=description)
-Two ways to enter the world:
-- In the START NEFARAM MCM, Choose a Chanterelle location.
-- Visit the Travel Agency, north of Helgen.
+## Quest Mods
 
-To start the quests, visit the various Quest Boards.
+| Quest | How to Start |
+|-------|--------------|
+| [Sirenroot](https://www.nexusmods.com/skyrimspecialedition/mods/70917) | Speak to Frissa Black-Briar at Elgrim's Elixirs in Riften |
+| [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565) | Complete *Way of the Voice* and reach level 10. Imperial courier Theodyn Bienne will find you and deliver a message |
+| [Beyond Skyrim: Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917) | Go to Pale Pass near Helgen |
+| [Skyrim Extended Cut: Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Reach level 20 and complete *The Mind of Madness*, then sleep 6 in-game hours or re-enter Solitude to trigger the opening events |
+| [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/) | Ask the innkeeper of the Winking Skeever in Solitude about work, or discover the new coastal location |
+| [Hel Rising](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/) | Ask the innkeeper at Windpeak Inn in Dawnstar if he's heard anything interesting of late |
+| [Dark Destiny](https://www.nexusmods.com/skyrimspecialedition/mods/84998) | Enter Pinemoon Cave |
+| [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911) | Know at least 1 word each of Slow Time and Fire Breath, then buy the Snow Elf Mirror from Belethor's General Goods (found in Labyrinthian Passages) |
+| [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061) | Complete *Destroy the Dark Brotherhood!* and speak to Commander Maro |
+| [Sleepwalking Into a Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047) | Speak with Ralforn at Green-Tip Cabin (new location NE of Ivarstead), who asks you to find his wife Gretska |
+| [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603) | Enter via the START NEFARAM MCM or visit the Travel Agency north of Helgen. Start individual quests at the in-world Quest Boards |
 
 
 # Vicn quest mods
@@ -44,41 +31,25 @@ Get to Vigilant Act 4 and complete "Discerning the Transmundane". You will meet 
 ## [Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789)
 Get to Vigilant Act 4 and complete "Dragonslayer". Activate the doll located in the High Hrothgar courtyard, after the Whirlwind Sprint gate.
 
+## Followers
 
-# Followers
-## [Interesting NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/29194)
-Many NPCs, many quests. [Read the Wiki](https://3dnpc.com/wiki/interesting-npcs/quests/).
-## [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)
-Meet Serana during the Dawnguard main quest.
-## [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
-You will find Inigo in Riften Jail. He's next to Sibbi Black-Briar in the first cell on your left. Keep an eye out for notes referring to Inigo on your travels. If your character needs a reason to visit the jail they may give you the excuse you require. Inigo is technically not a prisoner. You don't have to pick the lock to his cell. Read the letter on the table on your way in to learn more.
-## [Mythos](https://craftian.itch.io/mythos)
-* To find Bacchus, head to the Bee and Barb in Riften and look for a note pinned to the pillar next to the stairs.
-* To find Karna, head to the Sleeping Giant Inn in Riverwood.
-## [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/20035)
-He's waiting for you in Dead Man's Drink, in Falkreath.
-## [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893)
-You can find Xelzaz by the Southern Morrowind Gate. This is located east of Dayspring Canyon and north east of Stendarr's Beacon. Speak with him and he will introduce himself. You may find a note on the bar in the Bee and Barb talking about Xelzaz. If you pick up the note you get a quest to go find him. 
-
-Please note: If you plan to play Dawnguard on the side of the Volkihar Clan, recruit and bring Xelzaz along when you join them. Otherwise he will leave your game.
-## [Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/19075)
-* You can ask Orgnar in Riverwood about anything interesting happening in town which prompts you to investigate Kaidan's Old Camp.
-* If you search his camp, you will find evidence of a Thalmor battle there, and orders to capture Kaidan which leads you to his location.
-* After you are level 20, you can randomly find the same orders on random Thalmor.
-## [Katana - Journey in the Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/69622)
-Head over to the Winking Skeever. Katana's upstairs, probably eating.
-## [Daegon Legacy](https://www.nexusmods.com/skyrimspecialedition/mods/112097)
-Find her alone in the Sleeping Giant Inn after being attacked by witch hunters. 
-## [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)
-In Falkreath Hold. Look for Auri's Pod on your map.
-## [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874)
-Located in Markarth, Silverblood Inn.
-## [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298)
-Go to Peak's Shade Tower and find Gore.
-## [Misty Skye](https://www.nexusmods.com/skyrimspecialedition/mods/16374)
-Approach the Drunken Huntsman in Whiterun.
-## [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669)
-The adventure begins by looting the message in a bottle at White River Watch.
+| Follower | Location | How to Start |
+|----------|----------|--------------|
+| [Interesting NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/29194) | Various | Many NPCs and quests, [read the wiki](https://3dnpc.com/wiki/interesting-npcs/quests/) |
+| [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161) | Dimhollow Crypt| Meet Serana during the Dawnguard main quest |
+| [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461) | Riften Jail | Find him in the first cell on the left, next to Sibbi Black-Briar. His cell is unlocked. Read the letter on the table on the way in. Keep an eye out for notes referring to him on your travels |
+| [Bacchus (Mythos)](https://craftian.itch.io/mythos) | Riften | Find the note pinned to the pillar next to the stairs in the Bee and Barb |
+| [Karna (Mythos)](https://craftian.itch.io/mythos) | Riverwood | Sleeping Giant Inn |
+| [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/20035) | Falkreath | Dead Man's Drink |
+| [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) | Southern Morrowind Gate | East of Dayspring Canyon. A note in the Bee and Barb also starts a quest to find him. |
+| [Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/19075) | Near Riverwood | Ask Orgnar in Riverwood about local happenings → investigate Kaidan's Old Camp → follow the Thalmor evidence. Alternatively, Thalmor orders spawn on random enemies after level 20 |
+| [Katana](https://www.nexusmods.com/skyrimspecialedition/mods/69622) | Solitude | Upstairs in the Winking Skeever |
+| [Daegon](https://www.nexusmods.com/skyrimspecialedition/mods/112097) | Riverwood | Find her in the Sleeping Giant Inn after she's attacked by witch hunters |
+| [Auri](https://www.nexusmods.com/skyrimspecialedition/mods/11278) | Falkreath Hold | Look for Auri's Pod on your map |
+| [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) | Markarth | Silverblood Inn |
+| [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298) | The Reach | Peak's Shade Tower |
+| [Misty Skye](https://www.nexusmods.com/skyrimspecialedition/mods/16374) | Whiterun | Approach the Drunken Huntsman |
+| [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669) | Whiterun Hold | Loot the message in a bottle at White River Watch |
 
 
 

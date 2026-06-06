@@ -13,7 +13,7 @@ In this page, you'll find quick locations and tips to starts the quests added in
 | [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/) | Ask the innkeeper of the Winking Skeever in Solitude about work, or discover the new coastal location |
 | [Hel Rising](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/) | Ask the innkeeper at Windpeak Inn in Dawnstar if he's heard anything interesting of late |
 | [Dark Destiny](https://www.nexusmods.com/skyrimspecialedition/mods/84998) | Enter Pinemoon Cave |
-| [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911) | Know at least 1 word each of Slow Time and Fire Breath, then buy the Snow Elf Mirror from Belethor's General Goods (found in Labyrinthian Passages) |
+| [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911) | Know at least 1 word each of Slow Time and Fire Breath, then buy the Snow Elf Mirror from Belethor's General Goods |
 | [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061) | Complete *Destroy the Dark Brotherhood!* and speak to Commander Maro |
 | [Sleepwalking Into a Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047) | Speak with Ralforn at Green-Tip Cabin (new location NE of Ivarstead), who asks you to find his wife Gretska |
 | [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603) | Enter via the START NEFARAM MCM or visit the Travel Agency north of Helgen. Start individual quests at the in-world Quest Boards |

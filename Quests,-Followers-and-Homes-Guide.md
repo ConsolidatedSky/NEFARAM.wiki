@@ -143,11 +143,9 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | Windstad Manor | Hjaalmarch Hold | 5,000 *(land only)* | After Jarl quest |
 | Heljarchen Hall | Pale Hold | 5,000 *(land only)* | After Jarl quest |
 
----
-
 ## Free Faction HQ
 
-> These location come with free beds by joining their respective factions.
+> These locations come with free beds by joining their respective faction.
 
 - Sky Haven Temple
 - College of Winterhold
@@ -155,8 +153,6 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 - Dark Brotherhood
 - Fort Dawnguard / Volkihar Keep
 - Thieves Guild
-
----
 
 ## Anniversary Edition (AE)
 
@@ -171,8 +167,6 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | Goldenhills Plantation | Whiterun Hold | 10,000 | Level 15, talk to innkeeper of Rorikstead or Whiterun |
 | Gallows Hall | Eastmarch Hold | 7,500 | Note at entrance |
 | Hendraheim | Reach Hold | 25,000 | Eydvina Shield-Hearth |
-
----
 
 ## Mods
 

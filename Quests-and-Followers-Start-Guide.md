@@ -124,7 +124,61 @@ Enter the main area of the Bannered Mare in Whiterun and listen to the conversat
 Go to Morihaus' Refuge near the lake east in Bruma.
 ## [Knight of the North - Divine Crusader Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/45869)
 There are many ways to start the quest. Next to every relic in the world is a journal or note that will begin the quest. However, the "best" place to start is near the Tower Stone in Winterhold. All the notes you find nearby relics try to nudge you in this direction.
-## [CC Farming - Tweaks Enhancements and Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/69029)
-Get to level 15 and talk to an innkeeper in either Rorikstead or Whiterun and ask them: "Are there any problems around town that need handling?"
 ## [CC Bittercup - Tweaks and Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/81665?tab=description)
 In Falkreath, go to the Dead Man's Drink and into the owner's room where you will find a note entitled Mysterious Altar
+
+# Player Houses
+
+## Vanilla
+
+| Home | Location | Cost | How to Acquire |
+|------|----------|------|----------------|
+| Breezehome | Whiterun | 15,000 | Steward |
+| Vlindrel Hall | Markarth | 32,000 | Steward |
+| Honeyside | Riften | 20,000 | Steward |
+| Hjerim | Windhelm | 28,000 | Steward *(after quest: Blood on the Ice)* |
+| Proudspire Manor | Solitude | 50,000 | Steward |
+| Severin Manor | Raven Rock | 10,000 | Steward *(after quest: Served Cold)* |
+| Lakeview Manor | Falkreath Hold | 5,000 *(land only)* | After Jarl quest |
+| Windstad Manor | Hjaalmarch Hold | 5,000 *(land only)* | After Jarl quest |
+| Heljarchen Hall | Pale Hold | 5,000 *(land only)* | After Jarl quest |
+
+---
+
+## Free Faction HQ
+
+> These location come with free beds by joining their respective factions.
+
+- Sky Haven Temple
+- College of Winterhold
+- Companions
+- Dark Brotherhood
+- Fort Dawnguard / Volkihar Keep
+- Thieves Guild
+
+---
+
+## Anniversary Edition (AE)
+
+| Home | Location | Cost | How to Acquire |
+|------|----------|------|----------------|
+| Tundra Homestead | Whiterun Hold | 20,000 | <details><summary>Spoiler</summary>Kill Nazeem and Ahlam, or find Thalmor Dossier on them</details> |
+| Dead Man's Dread | Sea of Ghosts | Free | Read *The Restless* in The Winking Skeever, Solitude |
+| Bloodchill Manor | Pale Hold | Free | Note from Courier at level 12 |
+| Nchuanthumz | Eastmarch Hold | Free | Read *Seeks-Ancient-Artifacts* in Frozen Hearth, Winterhold |
+| Myrwatch | Hjaalmarch Hold | 30,000 | Tolfdir |
+| Shadowfoot Sanctum | Riften | 7,500 | Vekel the Man |
+| Goldenhills Plantation | Whiterun Hold | 10,000 | Level 15, talk to innkeeper of Rorikstead or Whiterun |
+| Gallows Hall | Eastmarch Hold | 7,500 | Note at entrance |
+| Hendraheim | Reach Hold | 25,000 | Eydvina Shield-Hearth |
+
+---
+
+## Mods
+
+| Home | Location | Cost | How to Acquire |
+|------|----------|------|----------------|
+| Fort Valus | Wyrmstooth | 30,000 | Enter Muster |
+| White-Pine Lodge | Bruma | 10,000 | Steward *(after quest: Service Rewarded)* |
+| Bluesky Hall | Whiterun | Variable | Quintus |
+| Graystone Lodge | Windhelm | 800 | Note at entrance |

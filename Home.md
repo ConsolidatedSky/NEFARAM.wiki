@@ -15,6 +15,6 @@
   - [Installation Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Installation)
   - [Manual Download Links](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links)
   - [Crafts](https://github.com/ConsolidatedSky/NEFARAM/wiki/Crafts)
-  - [Quests and Followers Start Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests-and-Followers-Start-Guide)
+  - [Quests, Followers and Homes Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests-and-Followers-Start-Guide)
   - [Misc. Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips)
 

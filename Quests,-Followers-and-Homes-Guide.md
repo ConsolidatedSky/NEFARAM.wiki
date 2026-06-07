@@ -133,7 +133,7 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | Dead Man's Dread | Sea of Ghosts | Free | Read *The Restless* in The Winking Skeever, Solitude |
 | Bloodchill Manor | Pale Hold | Free | Note from Courier *(after quest: Awakening)*|
 | Nchuanthumz | Eastmarch Hold | Free | Read *Seeks-Ancient-Artifacts* in Frozen Hearth, Winterhold |
-| Myrwatch | Hjaalmarch Hold | 30,000 | Tolfdir |
+| Myrwatch | Hjaalmarch Hold | 30,000 | Note at entrance, Tolfdir |
 | Shadowfoot Sanctum | Riften | 7,500 | Vekel the Man |
 | Goldenhills Plantation | Whiterun Hold | 10,000 | Level 15, talk to innkeeper of Rorikstead or Whiterun |
 | Gallows Hall | Eastmarch Hold | 7,500 | Note at entrance |

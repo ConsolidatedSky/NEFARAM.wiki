@@ -131,7 +131,7 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 |------|----------|------|----------------|
 | Tundra Homestead | Whiterun Hold | 20,000 | During the Main Quest OR: <details><summary>**Spoiler !!**</summary>Kill Nazeem and Ahlam, or find Thalmor Dossier on them</details> |
 | Dead Man's Dread | Sea of Ghosts | Free | Read *The Restless* in The Winking Skeever, Solitude |
-| Bloodchill Manor | Pale Hold | Free | Note from Courier *(after quest: Awakening)*|
+| Bloodchill Manor | Pale Hold | Free | Note from Courier after level 12 |
 | Nchuanthumz | Eastmarch Hold | Free | Read *Seeks-Ancient-Artifacts* in Frozen Hearth, Winterhold |
 | Myrwatch | Hjaalmarch Hold | 30,000 | Note at entrance, Persuade Tolfdir <details><summary>**Spoiler !!**</summary>3 ways: 1: Complete [Shalidor's Maze](https://en.uesp.net/wiki/Skyrim:Shalidor%27s_Maze), obtain [Diadem of the Polymath](https://en.uesp.net/wiki/Skyrim:Diadem_of_the_Savant), 2: Complete the College of Winterhold questline, 3: a very hard Persuasion check.</details>|
 | Shadowfoot Sanctum | Riften | 7,500 | Vekel the Man |

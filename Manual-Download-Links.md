@@ -24,6 +24,8 @@
 
 [Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
 
+[BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
+
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
 [BaboDialogue 6.0.0.2 stability patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)

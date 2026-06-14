@@ -54,7 +54,7 @@
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 7.12.12_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
+[Diary Of Mine 8.2.2_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
 
 [DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
@@ -90,9 +90,9 @@
 
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
-[PAH_AndYouGetASlave_0.63b_SSE.7z](https://www.loverslab.com/files/file/4318-pah-and-you-get-a-slave-lese/)
+[PAH_AndYouGetASlave_0.72f_DOM_SSE.7z](https://www.loverslab.com/files/file/49006-paradise-halls-and-you-get-a-slave-by-musje-se-update/?do=download)
 
-[PAH_HomeSweetHome_1.33b_SSE.7z](https://www.loverslab.com/files/file/2845-paradise-halls-home-sweet-home-sele/)
+[PAH_HomeSweetHome_1.42c_DOM_SSE.7z](https://www.loverslab.com/files/file/49005-paradise-halls-home-sweet-home-by-musje-se-update/?do=download)
 
 [Practical Defeat ReAnimated 0.4.8.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
 

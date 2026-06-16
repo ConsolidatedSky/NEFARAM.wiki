@@ -102,6 +102,8 @@
 
 [Public Whore v1.2.4 SE.zip](https://www.loverslab.com/files/file/17026-public-whore/)
 
+[Public Whore Jail Replacement 1.1.zip](https://www.loverslab.com/files/file/49416-public-whore-jail-replacement/)
+
 [Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
 
 [SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)

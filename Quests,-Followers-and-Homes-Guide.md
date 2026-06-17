@@ -144,6 +144,7 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 | Home | Location | Cost | How to Acquire |
 |------|----------|------|----------------|
 | Fort Valus | Wyrmstooth | 30,000 | Enter Muster |
+| Dev Aveza | Haafingar Hold| Free | Enter the ship |
 | White-Pine Lodge | Bruma | 10,000 | Steward *(after quest: Service Rewarded)* |
 | Bluesky Hall | Whiterun | Variable | Quintus |
 | Graystone Lodge | Windhelm | 1,000 | Note at entrance |

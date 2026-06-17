@@ -48,7 +48,7 @@ Latest version of Skyrim Anniversary Edition WITH all the paid Creation Club con
 Minimum for 1080p/60fps:
 
     i7 9700k or AMD 3600x
-    16GB Ram + 40GB Pagefile
+    16GB Ram
     SSD
     RTX 2060 (8GB vram minimum!)
 
@@ -56,13 +56,11 @@ Minimum for 1080p/60fps:
 Recommended for 1440p/80fps:
 
     AMD 7600x
-    32GB Ram + 40GB Pagefile
+    32GB Ram
     SSD (NVMe)
     RTX 4070 (12GB vram)
 
 You can optionally enable DLSS, if your card supports it.
-
-[How to set pagefile](https://mcci.com/support/guides/how-to-change-the-windows-pagefile-size/)
 
 Size : 220 GB ( and another 200 for the downloads). **Put the modlist on an SSD please.**
 

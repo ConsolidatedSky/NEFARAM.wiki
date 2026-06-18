@@ -84,7 +84,7 @@
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
 
-[MoreNastyCrittersSE&AE_v16_1F.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
+[MoreNastyCrittersSE&AE_v16_1G.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 

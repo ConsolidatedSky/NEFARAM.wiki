@@ -102,6 +102,8 @@ In Falkreath, go to the Dead Man's Drink and into the owner's room where you wil
 
 ## Vanilla
 
+> Most vanilla player homes no longer require Thaneship.
+
 | Home | Location | Cost | How to Acquire |
 |------|----------|------|----------------|
 | Breezehome | Whiterun | 15,000 | Steward |

@@ -42,7 +42,7 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
-[Devious Curses_0.8.5.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
+[Devious Curses_0.9.0.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
 
 [Devious Devices NG 0.4.2.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 

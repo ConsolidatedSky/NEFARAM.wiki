@@ -28,8 +28,6 @@
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
-[BaboDialogue 6.0.0.2 stability patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
-
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
 [CreatureFrameworkV4_0.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)

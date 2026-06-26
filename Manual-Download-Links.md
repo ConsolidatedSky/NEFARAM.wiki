@@ -88,9 +88,9 @@
 
 [No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
-[PAH_AndYouGetASlave_0.72g_DOM_SSE.7z](https://www.loverslab.com/files/file/49006-paradise-halls-and-you-get-a-slave-by-musje-se-update/?do=download)
+[PAH_AndYouGetASlave_0.72h_DOM_SSE.7z](https://www.loverslab.com/files/file/49006-paradise-halls-and-you-get-a-slave-by-musje-se-update/?do=download)
 
-[PAH_HomeSweetHome_1.42d_DOM_SSE.7z](https://www.loverslab.com/files/file/49005-paradise-halls-home-sweet-home-by-musje-se-update/?do=download)
+[PAH_HomeSweetHome_1.42f_DOM_SSE.7z](https://www.loverslab.com/files/file/49005-paradise-halls-home-sweet-home-by-musje-se-update/?do=download)
 
 [Practical Defeat ReAnimated 0.4.8.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
 

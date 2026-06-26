@@ -148,6 +148,8 @@
 
 [The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
+[TTOF 2.3.0 Voice (All Characters - IndexTTS & ElevenLabs).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/?do=download)
+
 [SexLabSisterhoodofDibellaSE20260103.7z](https://www.loverslab.com/files/file/26037-the-sisterhood-of-dibella-se-january-2025/)
 
 [SisterhoodOfDibellaVoicePackSE20260103.7z](https://www.loverslab.com/files/file/26037-the-sisterhood-of-dibella-se-january-2025/)

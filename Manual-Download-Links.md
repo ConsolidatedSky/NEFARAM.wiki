@@ -52,7 +52,7 @@
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
-[Diary Of Mine 8.2.3a_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
+[Diary Of Mine 8.3.1a_SE_fomod.7z](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
 
 [DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 

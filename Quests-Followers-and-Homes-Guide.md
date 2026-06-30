@@ -75,6 +75,7 @@ Saveral ways to start the mod:
 * By asking to start: speak to any one of the new Thanes positioned near the Jarls, and you can volunteer yourself easily.
 * Get sold to a city via Simple Slavery++, and you'll be sent straight into 'enforced mode', in which you can't leave the city and have a more difficult quota.
 * Commit a serious crime (>10,000 bounty), and when surrendering, ask to not be sent go jail. The bounty will be tansformed to a quota, with interest.
+* (Hard Mode) Buy a Whore Licence at a Quartemaster.
 ## [Amorous Adventures](https://www.nexusmods.com/skyrimspecialedition/mods/7305)
 Many quests. Read the mod page. The Serana quest is obviously disabled in NEFARAM due to the presence of [Serana Dialogue Addon](https://www.nexusmods.com/skyrimspecialedition/mods/32161).
 ## [Babodialogue](https://www.loverslab.com/files/file/17496-babodialogue/)

@@ -24,7 +24,7 @@
 
 [Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
 
-[BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
+[BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
@@ -74,7 +74,7 @@
 
 [Inventory Interface Information Injector (I4) - Devious Devices Patch 7](https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/)
 
-[Laura's Bondage Shop v3.55 SE.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-24-dec-2024-v353-lese/)
+[Laura's Bondage Shop v3.55 SE.7z](https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-16-aug-2025-v355-le-se/?do=download)
 
 [LewdMarks v2.02 all-in-one.7z](https://www.loverslab.com/files/file/9655-lewdmarks/?do=download)
 

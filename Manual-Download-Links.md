@@ -66,6 +66,8 @@
 
 [Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
+[FHU baka 2.0.3.13 patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
+
 [GSPoses SE 20 03.7z](https://www.loverslab.com/files/file/8148-gsposes-slal/?do=download)
 
 [Heat and Hunger - v2.1 FOMOD.7z](https://www.loverslab.com/files/file/22493-heat-hunger-sunhelm-addon/)

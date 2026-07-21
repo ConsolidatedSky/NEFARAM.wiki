@@ -22,7 +22,7 @@ You can hide quests you dont want to do with [Hide Those Quests ](https://www.ne
 
 Press Shift while interacting with stuff to access more options.
 
-If you crash, find the logs in MO@ by pressing the wrench icon on top, then "Crash Log Viewer"
+If you crash, find the logs in MO2 by pressing the wrench icon on top, then "Crash Log Viewer"
 
 To play a Futa character, you need to go into T.N.G. MCM and configure it as you want.
 

@@ -14,7 +14,7 @@
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
-[Animal Research 05 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+[Animal Research 056 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
 
 [Animal ResearchReplacers.zip](https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/)
 

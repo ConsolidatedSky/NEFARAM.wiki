@@ -10,11 +10,11 @@
 
 # Loverslab
 
-[1537070476_AnubSLAL022023SSELLver.rar](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn-sse-072025-slal-slsb/)
+[7.2025 SSE SLAL+SLSB LL ver.7z](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn/)
 
 [Amorous Adventures Text and Player Dialogue Revision.zip](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
 
-[Animal Research 055 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
+[Animal Research 05 LE_SE_AE.7z](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)
 
 [Animal ResearchReplacers.zip](https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/)
 
@@ -23,6 +23,8 @@
 [Assorted Futanari Texture Patches - Diamond TRX.7z](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
 
 [Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
+
+[BaboDialogue 6.1.1.1 stability patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
 
 [BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
 
@@ -40,7 +42,7 @@
 
 [dD Follower Escape V1.00 SE.7z](https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/)
 
-[Devious Curses_0.9.0.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
+[DeviousCurses_0.9.0.1.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
 
 [Devious Devices NG 0.4.2.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
@@ -136,11 +138,11 @@
 
 [Sink of Scrubbing - SexLab Integration v1_1_0.zip](https://www.loverslab.com/files/file/33962-sink-of-scrubbing-sexlab-integration/?do=download)
 
-[SLAL_Billyy_Animations v10.3 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
+[SLAL_Billyy_Animations v10. SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.21.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+[SubmissiveLolaResubmission 2.1.22.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
 
 [2026_04_26_The Trappings of Fate v2.3.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

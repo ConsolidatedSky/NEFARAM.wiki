@@ -70,7 +70,7 @@ Made for keyboard playing, but some people in the discord server play with contr
 
 Prior to installing NEFARAM, please complete the following steps.
 
-1. Install [Visual C++ x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) & [.Net Runtime v5 desktop x64](https://dotnet.microsoft.com/download/dotnet/5.0/runtime).
+1. Install [Visual C++ x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) & [.Net Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 2. Verify local file of your Skyrim installation. **Make sure it is set to english language**.
 3. Start the game once and let it do the graphics check. Do not worry about the settings as it will be replaced during installation. Press Play.
 4. The game will download the creations. If you tab out the downloads will pause.

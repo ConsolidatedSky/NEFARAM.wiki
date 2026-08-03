@@ -24,8 +24,6 @@
 
 [Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
 
-[BaboDialogue 6.1.1.1 stability patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
-
 [BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
@@ -64,9 +62,7 @@
 
 [FlufyFox_SLAL_SE_C 3.5.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
 
-[Fill Her Up](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
-
-[FHU baka 2.0.3.13 patch.zip](https://www.loverslab.com/files/file/41804-crajjjj-patches-hub/?do=download)
+[Fill Her Up Baka Edition 2.11 Beta.7z](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
 [GSPoses SE 20 03.7z](https://www.loverslab.com/files/file/8148-gsposes-slal/?do=download)
 
@@ -104,7 +100,7 @@
 
 [Public Whore Jail Replacement 1.1.1.zip](https://www.loverslab.com/files/file/49416-public-whore-jail-replacement/)
 
-[Radiant Prostitution 8.1.1 SE.zip](https://www.loverslab.com/files/file/28746-radiant-prostitution-rmcw-edition/)
+[Radiant Prostitution-Gigolo SE v7.0.4.7z](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
 
 [SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 

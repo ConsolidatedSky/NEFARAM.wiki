@@ -46,10 +46,8 @@
 | [Ghaan Revealing Outfits](https://www.nexusmods.com/skyrimspecialedition/mods/39187) | Requires original item in inventory | Craft at tanning rack. Less skimpy variants distributed in world |
 | [Girls Heavy Armor](https://www.nexusmods.com/skyrimspecialedition/mods/17843) | Same as TAWOBA for Blades/Wolf | Delphine wears Blades variant |
 | [Bretonic Leather Armor](https://www.nexusmods.com/skyrimspecialedition/mods/62773) | Basic Smithing | — |
-| [Demon Hunter Armor](https://www.nexusmods.com/skyrimspecialedition/mods/28024) | Advanced Smithing | — |
 | [Stormcloak Warmaiden](https://www.nexusmods.com/skyrimspecialedition/mods/60530) | Basic Smithing + join Stormcloaks | Worn by some Stormcloaks |
 | [Knight of the Village](https://www.nexusmods.com/skyrimspecialedition/mods/62364) | Intermediate Smithing | Light armor, leather stats, reduced value. Only cuirasses (Gold/Red/Blue/White). Sold at Warmaiden's, Solitude |
-| [DX Ancient Draugr](https://www.nexusmods.com/skyrimspecialedition/mods/4731) | Advanced Smithing | — |
 | [Adventurer Armor Mashup](https://www.nexusmods.com/skyrimspecialedition/mods/8593) | Basic Smithing | Made light armor. Mix & match with TAWOBA |
 | [TsunTsun Armor](https://www.sunkeumjeong.com/post/tsuntsun-armor-remastered) | Journeyman Smithing | Counts as bikini. Worn by Grooella. Sold by Eorlund, Whiterun |
 | [Twilight Princess Armor](https://www.nexusmods.com/skyrimspecialedition/mods/71182) | Journeyman Smithing + *Awakening* (meet Serana) | Nerfed to Elven values. Worn by Serana. Sold by Ronthil, Castle Volkihar |

@@ -32,7 +32,7 @@
 
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
-[Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/
+[Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/)
 
 [CreatureFrameworkV4_0.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 

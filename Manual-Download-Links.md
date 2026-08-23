@@ -28,7 +28,11 @@
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
+[Babodialogue.7z](https://subscribestar.adult/posts/2395977) Scroll down to just above the comments
+
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
+
+[Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/
 
 [CreatureFrameworkV4_0.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
@@ -42,7 +46,7 @@
 
 [DeviousCurses_0.9.0.1.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
 
-[Devious Devices NG 0.4.2.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+[Devious Devices NG 0.4.3.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
@@ -56,7 +60,7 @@
 
 [DW-NG v2.0.7.7z](https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download)
 
-[FameCommentsReloadedSE1.2.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-reloaded/?do=download)
+[FameCommentsReloadedSE1.3.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-reloaded/?do=download)
 
 [FlufyFox_SLAL_SE_Human 3.6.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
 
@@ -140,7 +144,7 @@
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.22.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+[SubmissiveLolaResubmission 2.1.23.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
 
 [2026_04_26_The Trappings of Fate v2.3.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

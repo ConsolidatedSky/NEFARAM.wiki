@@ -174,7 +174,7 @@
 
 # Subscribestar
 
-[Babodialogue.7z](https://subscribestar.adult/posts/2395977) Scroll down to just above the comments
+[Babodialogue.7z](https://subscribestar.adult/posts/2395977) Scroll down to just above the comments, **Also if you have a UK IP, there will be an age check, use a VPN**
 
 
 

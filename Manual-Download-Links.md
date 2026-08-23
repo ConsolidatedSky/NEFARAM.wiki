@@ -28,8 +28,6 @@
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
 
-[Babodialogue.7z](https://subscribestar.adult/posts/2395977) Scroll down to just above the comments
-
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
 [Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/)
@@ -173,6 +171,10 @@
 [Devious Devices [SE][AE][VR] 5.2.7z](https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU)
 
 [ZaZ Animation Pack+ CBBE HDT V.8.0+SE2023.7z](https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg)
+
+# Subscribestar
+
+[Babodialogue.7z](https://subscribestar.adult/posts/2395977) Scroll down to just above the comments
 
 
 

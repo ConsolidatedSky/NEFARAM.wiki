@@ -90,6 +90,7 @@ Downloading and installing NEFARAM can take a while depending on your internet c
 4. The download location does not need to be on a SSD but it makes installing a bit faster.
 5. Press 'Install' to begin.
 6. Some mods from Loverslab will have to be manually downloaded. **Make sure you download them manually beforehand to minimize issues, using [this list](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links).** In the Wabbajack UI if you missed some, look on the top of windows that appear to know which files to download.
+
 🇬🇧 **British people: You need a VPN to access one of the download link, or verify your identity there.**
 7. If you have Nexus Premium you can just let it process, if not then you need to get clicking !
 8. If the installation is successful, jump for joy and move onto [Final Steps](#final-steps). If the installation is unsuccessful, follow what is below.

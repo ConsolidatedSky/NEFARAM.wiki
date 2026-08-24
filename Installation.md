@@ -91,7 +91,7 @@ Downloading and installing NEFARAM can take a while depending on your internet c
 5. Press 'Install' to begin.
 6. Some mods from Loverslab will have to be manually downloaded. **Make sure you download them manually beforehand to minimize issues, using [this list](https://github.com/ConsolidatedSky/NEFARAM/wiki/Manual-Download-Links).** In the Wabbajack UI if you missed some, look on the top of windows that appear to know which files to download.
 
-🇬🇧 **BRITISH PEOPLE / COUNTRIES WITH AGE VERIFICATION ONLY: You need a VPN to access one of the download links, OR have a verified account on that website : [Subscribestar](https://www.subscribestar.com/).** Other countries don't need an account or a VPN.
+🇬🇧 **BRITISH PEOPLE / COUNTRIES WITH AGE VERIFICATION: You need a VPN to access one of the download links, or have a verified account on [Subscribestar](https://www.subscribestar.com/).** Other countries don't need an account or a VPN.
 
 7. If you have Nexus Premium you can just let it process, if not then you need to get clicking !
 8. If the installation is successful, jump for joy and move onto [Final Steps](#final-steps). If the installation is unsuccessful, follow what is below.

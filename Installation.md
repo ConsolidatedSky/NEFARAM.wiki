@@ -74,7 +74,8 @@ Prior to installing NEFARAM, please complete the following steps.
 2. Verify local file of your Skyrim installation. **Make sure it is set to english language**.
 3. Start the game once and let it do the graphics check. Do not worry about the settings as it will be replaced during installation. Press Play.
 4. The game will download the creations. If you tab out the downloads will pause.
-5. You also need to have a [LoversLab](https://www.loverslab.com/) account, and **if you are connecting using a British IP**, a verified account in [Subscribestar](https://www.subscribestar.com/).
+5. You also need to have a [LoversLab](https://www.loverslab.com/) account
+6. **if you are connecting using a 🇬🇧 British IP address**, a verified [Subscribestar](https://www.subscribestar.com/) account.
 
 ## Installing Wabbajack
 

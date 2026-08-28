@@ -38,7 +38,36 @@ To change the position of your weapons (like if you want your sword on your back
 
 You can change ENB with the included [ENB Manager](https://www.nexusmods.com/skyrimspecialedition/mods/4143/).
 
+# Optional Mods
+#### Auto Resolution
+Automatically sets the resolution of the game. Some people want to manually change it, so first disable this mod.
 
+#### Texture Downscaler
+Dynamically reduces the resolution of textures to save on VRAM. Once enabled, you can tweak the settings in the F1 menu.
+
+#### Cached Recursive Directory Walk
+Enables caching of game files. Essentially, if you intend to just play the list and not modify it, enable it, and the initial game load time will be ~30% faster.
+
+#### Enable for more skimpy clothes distribution
+Augments the probability of female NPCs to wear revealing outfits.
+
+#### Disable skimpy clothes on NPCs
+Opposite of the above, tries to remove most slutty clothes distribution. Some clothes are still more revealing than in vanilla, but nothing crazy.
+
+#### Enable for widescreen support
+Not complete. You may need additional mods. Check the Discord server.
+
+#### PI-CHO ENB Performance ini
+This disables Parallax and some Shadow stuff giving a very noticeable FPS boost in some cases. Move the included enbseries.ini from this Folder into \Nefaram\Game Root and replace the file there. After that delete the Content of the enbcache Folder inside \Nefaram\Game Root.
+
+#### Fertility Mods
+Enables pregnancy and periods to the game. Can be safely enabled anytime, but don't disable it once you've started playing.
+
+#### Better Third Person Selection
+Has been known to cause crashes in the past, but the effects are really good, and is now probably stable. Recommended to enable.
+
+#### SoulsyHUD
+Adds an equipped items bar to the HUD, with additional info on equipped power, potions and poisons.
 
 
 # Resources

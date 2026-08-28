@@ -121,7 +121,7 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 
 # Final Steps
 1. Open ModOrganizer.exe in the main folder of the modlist.
-2. You can enable or disable optional settings in the *OPTIONAL MODS* category in the left pane.
+2. You can enable or disable optional settings in the *OPTIONAL MODS* category in the left pane. More info [Here](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips#optional-mods).
 3. Click on 'Play NEFARAM' on the top right when you're ready !
 4. And finally load the savegame called 'NEFARAM_Start'. Press Enter when you're in the game, after that instructions will be on screen.
 

@@ -1,6 +1,6 @@
 # please read everything below so at least it will be in the back of your head when you play.
 
-Ingame, Press F11 for a list of Key Bindings !!!
+Ingame, **Press F11 for a list of Key Bindings **!!!
 
 There are other optional settings you can enable in the 'MCM Recorder' mod.
 
@@ -68,11 +68,3 @@ Has been known to cause crashes in the past, but the effects are really good, an
 
 #### SoulsyHUD
 Adds an equipped items bar to the HUD, with additional info on equipped power, potions and poisons.
-
-
-# Resources
-Keyboard layout : Also middle mouse to change camera shoulder, Mouse4 for blocking even while dual wielding or unarmed, Mouse5 to toggle aimlock: 
-![alt text](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/KeyboardNEF17.png)
-
-HUD layout information :
-![alt text](https://github.com/ConsolidatedSky/NEFARAM/blob/main/hudinfo.png)

@@ -1,6 +1,6 @@
 # please read everything below so at least it will be in the back of your head when you play.
 
-Ingame, **Press F11 for a list of Key Bindings **!!!
+Ingame, **Press F11 for a list of Key Bindings !!!**
 
 There are other optional settings you can enable in the 'MCM Recorder' mod.
 

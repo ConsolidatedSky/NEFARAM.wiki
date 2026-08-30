@@ -60,7 +60,10 @@ Not complete. You may need additional mods. Check the Discord server.
 #### PI-CHO ENB Performance ini
 This disables Parallax and some Shadow stuff giving a very noticeable FPS boost in some cases. Move the included enbseries.ini from this Folder into \Nefaram\Game Root and replace the file there. After that delete the Content of the enbcache Folder inside \Nefaram\Game Root.
 
-#### Fertility Mods
+#### ENB Frame Generation
+Enables DLSS FR/FSR.
+
+#### Fertility Mode
 Enables pregnancy and periods to the game. Can be safely enabled anytime, but don't disable it once you've started playing.
 
 #### Better Third Person Selection

@@ -116,7 +116,7 @@
 
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSF Reloaded 4.0.3.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
+[SLSF Reloaded 4.1.0.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
 
 [Sexlab Cum Overlays Extended v0.1.0.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/?do=download)
 
@@ -142,7 +142,7 @@
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.23.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+[SubmissiveLolaResubmission 2.1.24.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
 
 [2026_04_26_The Trappings of Fate v2.3.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
 

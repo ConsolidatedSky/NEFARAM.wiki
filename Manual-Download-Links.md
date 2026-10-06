@@ -116,7 +116,7 @@
 
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSF Reloaded 4.1.0.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
+[SLSF Reloaded 4.1.1.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
 
 [Sexlab Cum Overlays Extended v0.1.0.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/?do=download)
 
@@ -166,7 +166,7 @@
 
 # Mega
 
-[BakaFactory ABC LE SE 3.31.7z](https://mega.nz/folder/YGwzCDYR#cZ686f1BwjmB4bErUzlOiw)
+[BakaFactory ABC LE SE 3.31.7z](https://mega.nz/folder/YGwzCDYR#cZ686f1BwjmB4bErUzlOiw) Click on "Standard Download", not Zip
 
 [Devious Devices [SE][AE][VR] 5.2.7z](https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU)
 

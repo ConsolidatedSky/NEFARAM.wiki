@@ -84,7 +84,7 @@
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
 
-[MM Valerica Lust of a Mother 1.24 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
+[Valerica Lust of a Mother 1.25 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
 [MoreNastyCrittersSE&AE_v16_2.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
@@ -116,7 +116,7 @@
 
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSF Reloaded 4.1.1.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
+[SLSF Reloaded 4.1.2.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
 
 [Sexlab Cum Overlays Extended v0.1.0.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/?do=download)
 

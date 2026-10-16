@@ -90,8 +90,6 @@
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 
-[No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
-
 [Practical Defeat ReAnimated 0.4.9.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
 
 [Practical Defeat Reanimated Voicepack.zip](https://www.loverslab.com/files/file/27944-practical-defeat-reanimated-047-voicepack/)

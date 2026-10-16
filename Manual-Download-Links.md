@@ -84,8 +84,6 @@
 
 [Milk-Mod-Economy-Assets-SE-2019-06-04.7z](https://www.loverslab.com/files/file/6103-milk-mod-economy-se/)
 
-[Valerica Lust of a Mother 1.25 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
-
 [MoreNastyCrittersSE&AE_v16_2.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
@@ -153,6 +151,8 @@
 [SisterhoodOfDibellaVoicePackSE20260103.7z](https://www.loverslab.com/files/file/26037-the-sisterhood-of-dibella-se-january-2025/)
 
 [TroublesofHeroineSAE3.0.2.rar](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
+
+[Valerica Lust of a Mother 1.25 Slab Edition.7z](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)
 
 [YameteKudasai Voice](https://www.loverslab.com/files/file/27956-yamete-kudasai-2125-voicepack/)
 

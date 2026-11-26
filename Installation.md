@@ -122,8 +122,9 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 # Final Steps
 1. Open ModOrganizer.exe in the main folder of the modlist.
 2. You can enable or disable optional settings in the *OPTIONAL MODS* category in the left pane. More info [Here](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips#optional-mods).
+> I recommend enabling Theo's Render Pipeline to enable DLSS Upscaler and Frame Generation.
 3. Click on 'Play NEFARAM' on the top right when you're ready !
-4. The first load in game is gonna be slow, as it is setting up the cache. Finally click 'NEW' to start a new game.
+4. The first load in game is gonna be slow, as it is setting up various caches. Finally click 'NEW' to start a new game.
 
 ### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) and [Quests, Followers and Homes Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests,-Followers-and-Homes-Guide) pages for more information on how to play the list.
 

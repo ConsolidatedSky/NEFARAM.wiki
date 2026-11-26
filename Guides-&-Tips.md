@@ -78,5 +78,5 @@ Enabling DECREASES performance by 2-3 FPS, and twice as much if enabled at the s
 Default Antialiasing method. **Recommended ON unless you enable Theo's Render Pipeline, in that case you need to disable it.**
 
 #### Theo's Render Pipeline
-Enables DLSS Frame Gen and DLSS Upscaler, and optionally DLSS5. Press Home in game for the settings. Disable **ENB Antialiasing FSR/DLAA before enabling this one**
+Enables DLSS Frame Gen and DLSS Upscaler, and optionally DLSS 5. Press Home in game for the settings. Disable **ENB Antialiasing FSR/DLAA before enabling this one**
 

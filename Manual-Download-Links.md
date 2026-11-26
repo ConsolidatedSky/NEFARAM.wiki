@@ -100,8 +100,6 @@
 
 [SLAL Animations By Leito](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL](https://www.loverslab.com/files/file/23737-sexlab-animation-loader/)
-
 [SlaveTatsSE-1.3.9.7z](https://www.loverslab.com/files/file/619-slavetats/?do=download)
 
 [SlaveTatsNG-0.8.1.7z](https://www.loverslab.com/files/file/35989-slavetatsng/)

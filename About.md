@@ -21,14 +21,14 @@ Inspired by the now defunct modlist Dungeons & Deviousness, but slightly less de
 Full modlist : [Click Here](https://loadorderlibrary.com/lists/nefaram) (may be outdated)
 
 ### Visuals
-This modlist uses [Seasons of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861) and a bunch of complimentary mods that will truly change the atmosphere in game. Each season last 30 days, so you will be able to experience them all in your playthrough.
+This modlist uses [Seasons of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861) and a bunch of complimentary mods that will truly change the atmosphere in game. Each season last 30 days, so you will be able to experience them all in your playthrough. This is one of the most optimized modlists you can find out there, while still looking good.
 
 ### Combat
-[Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741?tab=description)
-lots of tweaks with [Simonrim](https://www.nexusmods.com/skyrimspecialedition/users/67410746?tab=user+files), [NPCs use potions]([https://www.nexusmods.com/skyrimspecialedition/mods/40102](https://www.nexusmods.com/skyrimspecialedition/mods/67489)) (with [animations !](https://www.nexusmods.com/skyrimspecialedition/mods/45182)), [NPCStatRescaler](https://github.com/theSkyseS/NPCStatRescaler), [Precision](https://www.nexusmods.com/skyrimspecialedition/mods/72347?tab=description). For the combat feeling, expect it to be slower but more impacting than vanilla. [Potion Toxicity](https://www.nexusmods.com/skyrimspecialedition/mods/32576) also tweaks strategy.
+[Blade and Blunt](https://www.nexusmods.com/skyrimspecialedition/mods/34549?tab=description)
+lots of tweaks with [Simonrim](https://www.nexusmods.com/skyrimspecialedition/users/67410746?tab=user+files), [NPCs use potions]([https://www.nexusmods.com/skyrimspecialedition/mods/40102](https://www.nexusmods.com/skyrimspecialedition/mods/67489)) (with [animations !](https://www.nexusmods.com/skyrimspecialedition/mods/45182)), [Precision](https://www.nexusmods.com/skyrimspecialedition/mods/72347?tab=description). For the combat feeling, expect it to be slower but more impacting than vanilla. [Potion Toxicity](https://www.nexusmods.com/skyrimspecialedition/mods/32576) also tweaks strategy.
 
 ### Quests
-Big ones are [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565), [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603), All the [Vicn quests mods](https://next.nexusmods.com/profile/Vicn/mods), [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061), [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917), [Saints & Seducers Extended Cut](https://www.nexusmods.com/skyrimspecialedition/mods/72772), [Sirenroot](https://www.nexusmods.com/skyrimspecialedition/mods/70917), [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911), [Hel Rising](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/), and many more.
+Big ones are [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565), [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603), All the [Vicn quests mods](https://next.nexusmods.com/profile/Vicn/mods), [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061), [Beyond Skyrim - Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917), [Saints & Seducers Extended Cut](https://www.nexusmods.com/skyrimspecialedition/mods/72772), [Sirenroot](https://www.nexusmods.com/skyrimspecialedition/mods/70917), [The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911), [Hel Rising](https://www.loverslab.com/files/file/18745-hel-rising-norse-dungeon-quest-and-follower-mod-se/), and many more: [Click here for the full list, and how to start them.](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests-Followers-and-Homes-Guide#quest-mods)
 
 Many quests revamped : [Jayserpa](https://www.nexusmods.com/skyrimspecialedition/users/5201727?tab=user+files)'s quests, and tweaks to pretty much all of Skyrim's factions.
 
@@ -69,13 +69,11 @@ You need to be at least 18 Years Old to play the modlist.
 The situations depicted in the modlist do not represent any resemblance to reality and are obviously a fantasy and should stay that way.
 
 ### The mods
-based on Sexlab Framework, with lots of new animations.
+based on Sexlab Framework P+, with lots of new animations.
 
 I recommend reading a bit on each modpage here, I put small descriptions but there is no details. Some descriptions are annoted 'CUSTOM CHANGES', that means once you've read the modpage descriptions then read what I added and you will understand more.
 
 [SLO Aroused NG](https://www.nexusmods.com/skyrimspecialedition/mods/151502) : your character can get horny. Lots of stuff tied to so its more of a framework. Your arousal level appears on the bottom left of the HUD.
-
-[Sexlab Separate Orgasms](https://www.loverslab.com/files/file/5929-sexlab-separate-orgasm-se/) : Minigame during sex scenes. (check Keyboard layout below)
 
 [Devious Devices](https://www.loverslab.com/files/file/15078-devious-devices-le-50/) and [NG](https://www.loverslab.com/files/file/29779-devious-devices-ng/) : more of a framework for other mods but introduces bondage gear in Skyrim. I recommend you try to understand a bit how it works or it can become more frustrating than it is supposed to be. *CUSTOM CHANGES : You can buy and sell the devices to merchants (see bug list at the bottom tho)*
 

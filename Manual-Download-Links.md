@@ -24,6 +24,8 @@
 
 [Ayleid Stone Buttplugs.7z](https://www.loverslab.com/files/file/44293-ayleid-plugs-cbbe-3ba-himbo/?do=download) (February)
 
+[BakaFactory ABC LE SE 3.40.7z](https://www.loverslab.com/files/file/7556-animated-beasts-cocksabc-for-users-le-se/?do=download)
+
 [BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
 
 [Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
@@ -31,8 +33,6 @@
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
 [Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/)
-
-[CreatureFrameworkV4_0.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [CrosshairRefEventsFix_v0.0.1.7z](https://www.loverslab.com/files/file/25378-crosshairrefevents-script-hang-fix/)
 
@@ -44,13 +44,11 @@
 
 [DeviousCurses_0.9.0.1.7z](https://www.loverslab.com/files/file/41083-devious-curses-ng/)
 
-[Devious Devices NG 0.4.3.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+[Devious Devices NG 0.4.4.7z](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Devious Followers - Continued SE v 2.14.4.7z](https://www.loverslab.com/files/file/11732-devious-followers-continued-se/)
 
 [Devious Lore SE-AE v3.0.2.7z](https://www.loverslab.com/files/file/16231-devious-lore-se/)
-
-[Deviously Vanilla](https://www.loverslab.com/files/file/22482-deviously-vanilla-v029-re-upload/)
 
 [Deviously_Vanilla_voicepack_v029.7z](https://www.loverslab.com/files/file/27876-deviously-vanilla-v029-voicepack/)
 
@@ -88,7 +86,7 @@
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
 
-[Practical Defeat ReAnimated 0.4.9.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
+[Practical Defeat ReAnimated 0.5.1.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
 
 [Practical Defeat Reanimated Voicepack.zip](https://www.loverslab.com/files/file/27944-practical-defeat-reanimated-047-voicepack/)
 
@@ -100,8 +98,6 @@
 
 [Radiant Prostitution-Gigolo SE v7.0.4.7z](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
 
-[SL Tools](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
-
 [SLAL Animations By Leito](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
 [SLAL](https://www.loverslab.com/files/file/23737-sexlab-animation-loader/)
@@ -112,37 +108,31 @@
 
 [SLHH Expansion 3.85 Hotfix.7z](https://www.loverslab.com/files/file/6217-sexlab-horrible-harassment-expansion-lese/)
 
-[SLSF Reloaded 4.1.2.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
-
-[Sexlab Cum Overlays Extended v0.1.0.7z](https://www.loverslab.com/files/file/37671-ponzi-dump/?do=download)
+[SLSF Reloaded 4.2.1.zip](https://www.loverslab.com/files/file/35874-sexlab-sexual-fame-reloaded/?do=download)
 
 [SexLab Solutions v3 - Revisited SE v1.1.5.7z](https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/)
-
-[SexLab-Separate-Orgasm 2022-08-02.7z](https://www.loverslab.com/files/file/5929-sexlab-separate-orgasm-se/)
 
 [SexLabFrameworkAE_v166d.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v164c-010722/)
 
 [Sexlab Confabulation SE V1.7.4.zip](https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/)
 
-[Sexlab Framework Sound Replacer AIO.7z](https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer)
-
 [Sexlab Survival 0.685 BETA SE (14-Mar-2022).7z](https://www.loverslab.com/blogs/entry/20175-sl-survival/)
 
-[Simple Slavery Plus Plus 6.3.25 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
+[Simple Slavery Plus Plus 6.3.29 [SE].zip](https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/)
 
 [Simple Slavery Plus Plus 6.3.22 - Voice.7z](https://www.loverslab.com/topic/148601-simple-slavery-plus-plus/page/107/#comment-6809157)
 
 [Sink of Scrubbing - SexLab Integration v1_1_0.zip](https://www.loverslab.com/files/file/33962-sink-of-scrubbing-sexlab-integration/?do=download)
 
-[SLAL_Billyy_Animations v10.4 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
+[SLAL_Billyy_Animations v10.7 SE.7z](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-2-5)
 
 [SL smooth expressions 3.0.2.zip](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
-[SubmissiveLolaResubmission 2.1.24.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+[SubmissiveLolaResubmission 2.1.25.7z](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download)
+
+[Sexlab Stress and Fear 1.1.2.rar](https://www.loverslab.com/files/file/39060-stress-and-fear-sexlab-integration/?do=download)
 
 [2026_04_26_The Trappings of Fate v2.3.0.7z](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/)
-
-[The Book Of Sex SE v1.1.7z](https://www.loverslab.com/files/file/10091-the-book-of-sex-se/)
 
 [TTOF 2.3.0 Voice (All Characters - IndexTTS & ElevenLabs).zip](https://www.loverslab.com/files/file/22231-the-trappings-of-fate/?do=download)
 
@@ -163,8 +153,6 @@
 [TAWOBA REMASTERED 6.1 CBBE SE.7z](https://www.mediafire.com/file/vglmfgdbaubm2ti/TAWOBA+REMASTERED+6.1+CBBE+SE.7z/file)
 
 # Mega
-
-[BakaFactory ABC LE SE 3.31.7z](https://mega.nz/folder/YGwzCDYR#cZ686f1BwjmB4bErUzlOiw) Click on "Standard Download", not Zip
 
 [Devious Devices [SE][AE][VR] 5.2.7z](https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU)
 

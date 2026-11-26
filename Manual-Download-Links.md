@@ -26,7 +26,7 @@
 
 [BakaFactory ABC LE SE 3.40.7z](https://www.loverslab.com/files/file/7556-animated-beasts-cocksabc-for-users-le-se/?do=download)
 
-[BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
+[BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/)
 
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 

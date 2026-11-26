@@ -28,8 +28,6 @@
 
 [BakaFactory SLAL Animation 7.60.zip](https://www.loverslab.com/files/file/6707-bakafactorys-slal-animation-le-sse/?do=download)
 
-[Babodialogue 5.70 Voice Pack 1.00 SE.7z](https://www.loverslab.com/files/file/35644-babodialogue-580-voicepack/?do=download)
-
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
 [Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/)

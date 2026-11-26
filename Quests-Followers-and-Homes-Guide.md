@@ -17,6 +17,12 @@ In this page, you'll find quick locations and tips to starts the quests added in
 | [Penitus Oculatus](https://www.nexusmods.com/skyrimspecialedition/mods/21061) | Complete *Destroy the Dark Brotherhood!* and speak to Commander Maro |
 | [Sleepwalking Into a Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047) | Speak with Ralforn at Green-Tip Cabin (new location NE of Ivarstead), who asks you to find his wife Gretska |
 | [Chanterelle](https://www.nexusmods.com/skyrimspecialedition/mods/32603) | Enter via the START NEFARAM MCM or visit the Travel Agency north of Helgen. Start individual quests at the in-world Quest Boards |
+| [Midnight Sun](https://www.nexusmods.com/skyrimspecialedition/mods/163295) | Any level works, but level 15+ is recommended. Find the book *The Other Side, Vol I* at the Moorside Inn in Morthal |
+| [Dragonknight's Tale](https://www.nexusmods.com/skyrimspecialedition/mods/186475) | Level 15+ recommended at the start, level 30 by the end. Go to Honeystrand Cave and look for an abandoned Akaviri ruin |
+| [Meridia's Order](https://www.nexusmods.com/skyrimspecialedition/mods/102584) | Complete *The Break of Dawn*, then either wait in any major city for one of Meridia's Order's Paladins to greet you, or travel to the Sanctum (near Rimerock Burrow, far west of Solitude) and speak with High Priestess Alara |
+| [King of the Murkmire](https://www.nexusmods.com/skyrimspecialedition/mods/190459) | Head to the Lady Padomay, docked by the sawmill just upriver from the Solitude Docks, or find the "Calling all Adventurers!" notice in the Winking Skeever. Bring cure disease potions, as low-level characters will succumb to deadly infections |
+````
+````
 
 
 # Vicn quest mods
@@ -99,6 +105,8 @@ Go to Morihaus' Refuge near the lake east in Bruma.
 There are many ways to start the quest. Next to every relic in the world is a journal or note that will begin the quest. However, the "best" place to start is near the Tower Stone in Winterhold. All the notes you find nearby relics try to nudge you in this direction.
 ## [CC Bittercup - Tweaks and Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/81665?tab=description)
 In Falkreath, go to the Dead Man's Drink and into the owner's room where you will find a note entitled Mysterious Altar
+## Umbranox Umbra CC
+Become Guildmaster of the Thieves Guild, then read the letter "A Toast to the Guildmaster" on Mercer's desk to begin the Gray Cowl quest
 
 # Player Houses
 

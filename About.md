@@ -21,7 +21,7 @@ Inspired by the now defunct modlist Dungeons & Deviousness, but slightly less de
 Full modlist : [Click Here](https://loadorderlibrary.com/lists/nefaram) (may be outdated)
 
 ### Visuals
-This modlist uses [Seasons of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861) and a bunch of complimentary mods that will truly change the atmosphere in game. Each season last 30 days, so you will be able to experience them all in your playthrough. This is one of the most optimized modlists you can find out there, while still looking good.
+This modlist uses [Seasons of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861) and a bunch of complimentary mods that will truly change the atmosphere in game. Each season last 20 days, so you will be able to experience them all in your playthrough. This is one of the most optimized modlists you can find out there, while still looking good.
 
 ### Combat
 [Blade and Blunt](https://www.nexusmods.com/skyrimspecialedition/mods/34549?tab=description)

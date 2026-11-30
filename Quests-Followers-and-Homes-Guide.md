@@ -69,7 +69,9 @@ Ask any innkeepers if there is work to do around the inn.
 ## [Troubles of Heroine](https://www.loverslab.com/files/file/10454-troubles-of-heroine/)
 Too many quests to write all the starts here, just look at the modpage. In NEFARAM a lot of quests and NPCs of this mod are disabled by default in the MCM. 
 ## [Diary Of Mine](https://www.loverslab.com/files/file/16941-diary-of-mine-for-paradise-halls/)
-To discover the mod's use of potions, spells and family relationships, speak to Meet Olava in Whiterun and ask her about what troubles her.
+* Introduction quest: speak to Meet Olava in Whiterun and ask her about what troubles her.
+* Enslave defeated enemies with Hunter's Pride (L Key to activate)
+* Buy roaming slaves
 ## [Public Whore](https://www.loverslab.com/topic/165658-public-whore/)
 Saveral ways to start the mod:
 * Introduction Quests (Whiterun, Windhelm and Solitude): asking Balgruuf/Vignar if they have any work for you will begin Whiterun's quest, and speaking to Vedia Belenus in the Winking Skeever will start Solitude's quest.

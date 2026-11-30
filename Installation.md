@@ -62,7 +62,7 @@ Recommended for 1440p/80fps:
 
 > You can optionally enable DLSS, if your card supports it.
 
-Size : 220 GB ( and another 200 for the downloads). **Put the modlist on an SSD please.**
+Size : 250 GB ( and another 180 for the downloads). **Put the modlist on an SSD please.**
 
 Made for keyboard playing, but some people in the discord server play with controllers with no problems.
 

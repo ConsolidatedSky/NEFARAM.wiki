@@ -26,14 +26,12 @@ In this page, you'll find quick locations and tips to starts the quests added in
 # Vicn quest mods
 As these quests give very OP gear, the requirements are a bit more restrictive in NEFARAM than by default.
 
-## [DAC0DA](https://www.nexusmods.com/skyrimspecialedition/mods/134405)
-Complete "Horn of Jurgen Windcaller". Then visit Solitude, Something big will appear. Talk with Lokir or go to light house of Solitude.
-## [Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849)
-Complete "House of Horrors" and DAC0DA mod. Speak with Altano, who is located in the Windpeak Inn in Dawnstar.
-## [Glenmoril](https://www.nexusmods.com/skyrimspecialedition/mods/32998)
-Get to Vigilant Act 4 and complete "Discerning the Transmundane". You will meet an orphan called Lalanoah at the frontgate of Falkreath.
-## [Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789)
-Get to Vigilant Act 4 and complete "Dragonslayer". Activate the doll located in the High Hrothgar courtyard, after the Whirlwind Sprint gate.
+| Quest | How to Start |
+|-------|--------------|
+| [DAC0DA](https://www.nexusmods.com/skyrimspecialedition/mods/134405) | Complete "Horn of Jurgen Windcaller". Then visit Solitude, Something big will appear. Talk with Lokir or go to light house of Solitude.
+| [Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849) | Complete "House of Horrors" and DAC0DA mod. Speak with Altano, who is located in the Windpeak Inn in Dawnstar.
+| [Glenmoril](https://www.nexusmods.com/skyrimspecialedition/mods/32998) | Get to Vigilant Act 4 and complete "Discerning the Transmundane". You will meet an orphan called Lalanoah at the frontgate of Falkreath.
+| [Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789) | Get to Vigilant Act 4 and complete "Dragonslayer". Activate the doll located in the High Hrothgar courtyard, after the Whirlwind Sprint gate.
 
 ## Followers
 

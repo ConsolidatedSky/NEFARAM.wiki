@@ -45,7 +45,7 @@ It is recommended to have Nexus Premium, or you will have to do a lot of clickin
 ## Requirements
 Latest version of Skyrim Anniversary Edition WITH all the paid Creation Club content : **>>>> [THIS](https://store.steampowered.com/app/1746860/The_Elder_Scrolls_V_Skyrim_Anniversary_Upgrade/) <<<<**
 
-Minimum for 1080p/60fps:
+Minimum for Native 1080p/60fps:
 
     i7 9700k or AMD 3600x
     16GB Ram
@@ -53,7 +53,7 @@ Minimum for 1080p/60fps:
     RTX 2060 (8GB vram minimum!)
 
 
-Recommended for 1440p/80fps:
+Recommended for Native 1440p/60fps:
 
     AMD 7600x
     32GB Ram
@@ -62,7 +62,7 @@ Recommended for 1440p/80fps:
 
 > You can optionally enable DLSS, if your card supports it.
 
-Size : 250 GB ( and another 180 for the downloads). **Put the modlist on an SSD please.**
+Size : 250 GB (and another 180 for the downloads). **Put the modlist on an SSD please.**
 
 Made for keyboard playing, but some people in the discord server play with controllers with no problems.
 

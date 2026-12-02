@@ -56,11 +56,11 @@
 
 [FameCommentsReloadedSE1.3.7z](https://www.loverslab.com/files/file/14089-slsf-fame-comments-reloaded/?do=download)
 
-[FlufyFox_SLAL_SE_Human 3.6.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
+[FlufyFox_SLAL_SE_Human 3.6.2.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download)
 
-[FlufyFox_SLAL_SE_C 3.5.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
+[FlufyFox_SLAL_SE_C 3.7.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/)
 
-[Fill Her Up Baka Edition 2.11 Beta.7z](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
+[Fill Her Up Baka Edition 2.20.7z](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
 
 [GSPoses SE 20 03.7z](https://www.loverslab.com/files/file/8148-gsposes-slal/?do=download)
 

@@ -81,3 +81,6 @@ Default Antialiasing method. **Recommended ON unless you enable Theo's Render Pi
 Enables DLSS Frame Gen and DLSS Upscaler, and optionally DLSS 5. Press Home in game for the settings.
 > **Disable ENB Antialiasing FSR/DLAA before enabling this one**
 
+# Icons Guide
+
+![alt](https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/refs/heads/main/IconsInGame.png)

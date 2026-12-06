@@ -126,7 +126,7 @@ It is possible that you may encounter an error with Wabbajack when installing. S
 3. Click on 'Play NEFARAM' on the top right when you're ready !
 4. The first load in game is gonna be slow, as it is setting up various caches. Finally click 'NEW' to start a new game.
 
-### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) and [Quests, Followers and Homes Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests,-Followers-and-Homes-Guide) pages for more information on how to play the list.
+### Please read the [Guides & Tips](https://github.com/ConsolidatedSky/NEFARAM/wiki/Guides-&-Tips) and [Quests, Followers and Homes Guide](https://github.com/ConsolidatedSky/NEFARAM/wiki/Quests-Followers-and-Homes-Guide) pages for more information on how to play the list.
 
 You're DONE ! You can finally play :) Please endorse the modlist on [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/71749) if you like it, and join the [Discord Server](https://discord.gg/PdzCvGsbv4) for support, optional addons, and more tips !
 

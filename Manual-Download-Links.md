@@ -30,6 +30,8 @@
 
 [Balazar's Bitch v0.946 SE.7z](https://www.loverslab.com/files/file/29983-adventures-with-balazar-balazars-bitch-beta/)
 
+[Blowjob_Physics-1.3.7z](https://www.loverslab.com/files/file/53371-blowjob-physics/?do=download)
+
 [Buyable Slaves.zip](https://www.loverslab.com/files/file/50284-simple-buyable-slave-framework-diary-of-mine/)
 
 [CrosshairRefEventsFix_v0.0.1.7z](https://www.loverslab.com/files/file/25378-crosshairrefevents-script-hang-fix/)
@@ -81,6 +83,8 @@
 [MoreNastyCrittersSE&AE_v16_2.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download)
 
 [More Nasty Critters - Skeletons HD Patch.rar](https://www.loverslab.com/files/file/34938-more-nasty-critters-skeleton-replacer-hd-se-patch/)
+
+[Post Victim Dialogue 1.0.7z](https://www.loverslab.com/files/file/53083-post-victim-dialogue/?do=download)
 
 [Practical Defeat ReAnimated 0.5.1.7z](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download)
 

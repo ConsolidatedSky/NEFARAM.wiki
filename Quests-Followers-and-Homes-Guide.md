@@ -21,7 +21,7 @@ In this page, you'll find quick locations and tips to starts the quests added in
 | [Dragonknight's Tale](https://www.nexusmods.com/skyrimspecialedition/mods/186475) | Level 15+ recommended at the start, level 30 by the end. Go to Honeystrand Cave and look for an abandoned Akaviri ruin |
 | [Meridia's Order](https://www.nexusmods.com/skyrimspecialedition/mods/102584) | Complete *The Break of Dawn*, then either wait in any major city for one of Meridia's Order's Paladins to greet you, or travel to the Sanctum (near Rimerock Burrow, far west of Solitude) and speak with High Priestess Alara |
 | [King of the Murkmire](https://www.nexusmods.com/skyrimspecialedition/mods/190459) | Head to the Lady Padomay, docked by the sawmill just upriver from the Solitude Docks, or find the "Calling all Adventurers!" notice in the Winking Skeever. Bring cure disease potions, as low-level characters will succumb to deadly infections |
-
+|[Sjolthryn](https://www.nexusmods.com/skyrimspecialedition/mods/200831) | You can start the questline by speaking to Adryn, a Dunmer fisherman in Raven Rock's docks, or by heading to the House Redoran encampment in the island of Sjolthryn if you don't mind swimming.|
 
 # Vicn quest mods
 As these quests give very OP gear, the requirements are a bit more restrictive in NEFARAM than by default.
